@@ -1,6 +1,6 @@
 package com.feralenterprises.feralgear;
 
-import java.awt.KeyboardFocusManager;
+import java.awt.Window;
 import java.awt.Rectangle;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -163,8 +163,8 @@ final class Motion
     boolean resting()
     {
         if (staged) return false;
-        return clock.getAsLong() - touched > PATIENCE ||
-            KeyboardFocusManager.getCurrentKeyboardFocusManager().getActiveWindow() == null;
+        Window window = scene == null ? null : javax.swing.SwingUtilities.getWindowAncestor(scene);
+        return clock.getAsLong() - touched > PATIENCE || window == null || !window.isActive();
     }
 
     boolean running()

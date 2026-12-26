@@ -5,6 +5,7 @@ import java.awt.Component;
 import java.awt.Dimension;
 import java.awt.Graphics;
 import java.awt.Graphics2D;
+import java.awt.Window;
 import java.awt.event.ActionEvent;
 import java.awt.image.BufferedImage;
 import java.time.Instant;
@@ -461,12 +462,20 @@ final class GearPanel extends PluginPanel
         boolean ours = owner != null && javax.swing.SwingUtilities.isDescendingFrom(owner, leaving);
         shut();
         // Give the keyboard back to whoever had it. If the player already moved on, leave it alone.
-        if (ours && (typist == null || !typist.isShowing() || !typist.requestFocusInWindow())) requestFocusInWindow();
+        Window window = javax.swing.SwingUtilities.getWindowAncestor(this);
+        Component previous = typist;
+        typist = null;
+        if (ours && window != null && window.isFocused() &&
+            (previous == null || !previous.isShowing() ||
+                javax.swing.SwingUtilities.getWindowAncestor(previous) != window || !previous.requestFocusInWindow()))
+            requestFocusInWindow();
     }
 
-    private static Component typing()
+    private Component typing()
     {
-        return java.awt.KeyboardFocusManager.getCurrentKeyboardFocusManager().getFocusOwner();
+        // Only inspect the window containing this panel, never global keyboard state.
+        Window window = javax.swing.SwingUtilities.getWindowAncestor(this);
+        return window == null || !window.isFocused() ? null : window.getFocusOwner();
     }
 
     private void shut()
