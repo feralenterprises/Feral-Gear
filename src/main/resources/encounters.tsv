@@ -1,0 +1,67 @@
+Encounter	Order	Slayer	Quest	Food	Prayer bottles	Checks	Notes	Defence	Magic	Magic attack	Stab,Slash,Crush,Ranged,Light,Heavy,Magic	Size	Attributes	Flat armour	Defence priorities	Weakness	Hitpoints
+Scurrius	MRA	0	-	6	3	-	Rat bone weapons do extra damage here.	60	50	150	20,20,20,20,20,20,10	3	-	0	slcrm	-	500
+Brutus	MRA	0	-	6	0	snack	Step out of the way when he charges.	10	8	0	-7,-7,-7,-7,-7,-7,-3	3	-	0	c	earth 25	58
+Vorkath	RMA	0	DRAGON_SLAYER_II	12	4	venom,fire,crumble	Crumble Undead kills the spawn he sends at you in one cast.	214	150	150	26,108,108,26,26,26,240	7	dragon,undead,fiery	0	srm	fire 40	750
+Zulrah · green	A	0	REGICIDE	12	3	venom	Bring ranged gear for the blue form.	300	300	50	0,0,0,50,50,50,-45	5	-	0	r	fire 50	500
+Zulrah · blue	R	0	REGICIDE	12	3	venom	Bring magic gear for the green form.	300	300	50	0,0,0,0,0,0,300	5	-	0	rm	fire 50	500
+Yama	MAr	0	-	12	7	-	He is a demon, so demonbane weapons and spells do extra damage.	225	250	100	100,80,333,220,333,333,0	5	demon	0	srm	water 50	2500
+Dagannoth Rex	Amr	0	-	10	5	poison	He only uses melee, so a safe spot works. Plan your way through Waterbirth first.	255	0	0	255,255,255,255,255,255,10	3	-	0	s	earth 35	255
+Dagannoth Prime	Rma	0	-	10	6	poison	Stay out of Supreme's reach while you fight Prime.	255	255	0	255,255,255,10,10,10,255	3	-	0	m	earth 35	255
+Dagannoth Supreme	Mra	0	-	10	6	poison	This plan is for Supreme alone. Rex and Prime need their own gear.	128	255	0	10,10,10,550,550,550,255	3	-	0	r	earth 35	255
+Giant Mole	MRA	0	-	8	4	spade,light	It is dark down there, so bring a light. The mole digs away when it gets hurt.	200	200	0	60,80,100,60,60,60,80	3	-	0	c	earth 50	200
+Sarachnis	Mra	0	-	10	4	web	Weak to crush. Bring a knife or a slash weapon for the webs.	150	150	0	60,40,10,300,300,300,150	5	-	0	slcr	fire 40	400
+Obor	MAR	0	-	10	2	giant	A giant key opens his gate the first time, and his chest after a kill.	60	1	0	35,40,45,20,20,20,20	2	-	0	cr	earth 20	120
+Bryophyta	MRA	0	-	10	2	moss,axe	Finish her growthlings with an axe or secateurs.	100	90	0	0,0,0,0,0,0,0	3	-	0	cm	fire 50	115
+Hespori	MRA	0	-	8	2	poison	Its flowers die in one hit, so bring a fast weapon for them.	120	126	150	60,20,60,80,80,80,80	3	-	0	rm	fire 100	300
+Deranged archaeologist	Amr	0	-	8	3	-	Step away when he throws his books.	280	1	0	20,20,50,300,300,300,300	1	-	0	cr	-	200
+Amoxliatl	Mra	0	THE_HEART_OF_DARKNESS	10	4	-	Break the ice blocks with melee before they burst and heal her.	80	170	160	100,100,40,200,200,200,100	3	-	-2	m	fire 30	520
+The Hueycoatl	MAr	0	-	10	5	tail	The numbers are for the head. The tail only takes real damage from crush and earth spells.	125	50	200	100,100,0,350,350,350,200	7	dragon	0	slcrm	earth 60	2500
+Phantom Muspah · ranged	R	0	SECRETS_OF_THE_NORTH	12	6	-	Near the end it hides behind a shield. Whatever drains prayer breaks it faster.	200	150	280	185,134,120,56,56,56,437	5	-	0	rm	air 65	850
+Phantom Muspah · melee	A	0	SECRETS_OF_THE_NORTH	12	6	-	Freeze it or step back when it turns to melee.	200	150	280	185,134,120,261,261,261,34	5	-	0	s	air 65	850
+Kalphite Queen · first	M	0	-	10	6	poison,rope	Bring ranged or magic gear for the second form, and a rope for each of the two holes.	300	150	0	50,50,10,100,100,100,100	5	kalphite	0	srm	fire 40	255
+Kalphite Queen · second	RA	0	-	10	6	poison,rope	Bring melee gear for the first form, and a rope for each of the two holes.	300	150	0	100,100,100,10,10,10,10	5	kalphite	0	srm	fire 40	255
+Corporeal Beast	MRa	0	-	12	6	-	Spears on stab, spells and what ruby bolts take do full damage, the rest only half. Defence drains are not counted.	310	350	0	25,200,100,230,230,100,150	5	-	0	cm	earth 10	2000
+Royal Titans · Branda	MRA	0	-	10	6	blast	Water spells clear her fire elementals.	100	100	100	12,12,0,700,700,700,700	3	fiery	0	c	water 50	600
+Royal Titans · Eldric	MRA	0	-	10	6	blast	Fire spells clear his ice elementals.	100	100	100	12,12,0,700,700,700,700	3	-	0	c	fire 50	600
+General Graardor	MRA	0	-	10	8	hammer	You need 70 Strength, a hammer, and 40 kills or a key to get in. God items keep the others off you.	250	80	0	90,90,90,90,90,90,298	4	-	0	cr	earth 40	255
+Kree'arra	RA	0	-	10	8	grapple	You need 70 Ranged, a mith grapple, and 40 kills or a key to get in. Melee cannot reach it.	260	200	0	180,180,180,200,200,200,200	5	-	0	crm	air 30	255
+Commander Zilyana	Rma	0	-	10	8	stamina	You need 70 Agility, and 40 kills or a key to get in. Bring two ropes the first time.	300	300	200	100,100,100,100,100,75,100	2	-	0	cm	-	255
+K'ril Tsutsaroth	MRA	0	-	10	8	poison	You need 70 Hitpoints, and 40 kills or a key to get in. Demonbane does extra damage to him.	270	200	0	70,80,80,80,80,80,80	5	demon	0	lm	water 30	255
+Nex	RMa	0	-	10	9	restore	You need the frozen key to get to her. Most players bring a team.	260	230	100	40,140,35,190,190,150,300	3	-	0	crm	-	3400
+Skotizo	MRA	0	-	10	4	totem	Bring Arclight or Emberlight. One hit with it shuts off an altar.	200	280	0	80,80,80,130,130,130,80	5	demon	0	sm	water 40	450
+Barrows · Dharok	A	0	PRIEST_IN_PERIL	6	4	spade,chest	Bring ranged gear for Ahrim.	100	1	-58	252,250,244,249,249,249,-11	1	-	0	l	air 50	100
+Grotesque Guardians · Dusk	M	75	-	10	4	rock	Only on a gargoyle task. Bring ranged gear for Dawn.	100	140	0	0,0,0,0,0,0,0	4	golem	-1	lr	earth 40	450
+The Nightmare	Mra	0	-	12	6	restore	Weak to crush. Magic charges the totems twice as fast.	150	150	140	120,180,40,600,600,600,600	5	-	0	lrm	-	2400
+Phosani's Nightmare	Mra	0	-	12	6	restore	Weak to crush. Bring magic for the totems and a Sanfew serum for the parasite.	150	150	220	120,180,40,600,600,600,600	5	-	0	lrm	-	3200
+Araxxor	Mra	92	PRIEST_IN_PERIL	12	5	venom	Only on an araxyte task. Every colour of egg hatches a different spider.	135	190	260	160,75,15,218,218,218,237	7	-	0	crm	fire 50	1020
+Maggot King	MRA	0	-	10	5	-	You need The Blood Moon Rises. It starts behind a wall, where melee cannot reach it.	200	200	200	172,100,45,158,232,43,400	5	-	0	slcrm	fire 5	1500
+The Leviathan	Ra	0	DESERT_TREASURE_II__THE_FALLEN_EMPIRE	10	6	shadow	Melee cannot reach it. A Shadow spell stuns it for a moment.	250	160	160	260,190,230,50,50,25,280	7	-	0	slcrm	-	900
+The Whisperer	Amr	0	DESERT_TREASURE_II__THE_FALLEN_EMPIRE	10	6	blackstone	The blackstone fragment takes you to the Shadow Realm. Do not stay long, it drains your sanity.	250	180	190	180,300,220,300,300,300,10	3	-	0	rm	earth 60	900
+Vardorvis	Mra	0	DESERT_TREASURE_II__THE_FALLEN_EMPIRE	10	6	-	Weak to slash. The lower his health, the harder he hits and the easier he is to hit.	215	215	0	215,65,85,580,580,580,580	2	-	0	l	fire 35	700
+Duke Sucellus	Mra	0	DESERT_TREASURE_II__THE_FALLEN_EMPIRE	10	6	-	Two poisons wake him up. A pickaxe and a pestle and mortar are on the walls inside.	275	310	150	255,45,190,320,320,320,440	7	demon	0	cm	-	485
+Doom of Mokhaiotl	Rma	0	-	10	6	-	The numbers are for the first delve. Every delve after it is harder.	90	275	125	300,300,60,160,160,160,160	5	demon	0	slcrm	-	525
+Mad Angel	MRA	0	-	10	5	-	The numbers are for the stronger fight after Fallen From Grace.	175	150	280	60,80,40,185,205,165,185	3	golem	0	slcm	earth 15	755
+Abyssal Sire	MRA	85	-	10	6	poison,shadow	Only on an abyssal demon task. Stun it with Shadow spells, then break its vents.	250	200	0	40,60,50,60,60,60,20	6	demon	0	slc	-	425
+Kraken	A	87	-	8	9	explosive	Only on a cave kraken task. A fishing explosive wakes it right away.	1	1	0	0,0,0,300,300,300,130	4	-	0	m	earth 50	255
+Cerberus	MRA	91	-	8	9	-	Only on a hellhound task. Learn the order of the ghosts first.	100	220	50	50,100,25,100,100,100,65	5	demon	0	srm	water 40	600
+Thermonuclear smoke devil	MAr	93	-	10	5	mask	Only on a smoke devil task. Wear a face mask or a Slayer helmet against the smoke.	360	1	0	11,4,9,900,900,900,800	4	-	0	m	air 20	240
+Alchemical Hydra	RMA	95	-	10	6	poison,floor	Only on a hydra task. Lure it over the vents to weaken it, and bring boots for the hot floor.	100	260	45	75,150,150,45,45,45,150	6	dragon	0	rm	earth 50	1100
+Shellbane gryphon	MRa	51	TROUBLED_TORTUGANS	10	5	-	Only on a gryphon task. With 40 kg or more on you, it cannot knock you back.	120	100	0	10,20,40,60,60,60,100	4	-	0	slcr	air 50	400
+Tormented Demon	MRA	0	WHILE_GUTHIX_SLEEPS	8	8	-	Bring gear for a second style. Its shield stops a fifth of every hit, except from demonbane and abyssal weapons.	150	255	300	75,175,68,150,140,90,5	3	demon	0	slcrm	water 30	600
+Demonic Gorilla	MRa	0	MONKEY_MADNESS_II	10	7	-	Bring gear for a second style.	200	195	40	0,0,0,0,0,0,20	2	demon	0	crm	water 35	380
+Lizardman Shaman	Rma	0	-	10	5	poison,acid	Shayzien armour (5) stops their acid, but only with all five pieces on.	140	130	0	-20,40,30,0,-10,0,50	3	-	0	cr	-	150
+Eclipse Moon	Mra	0	-	0	0	inside	Weak to stab. You make food and potions inside. For all three Moons, bring a stab, a slash and a crush weapon.	60	100	0	0,100,100,500,500,500,500	5	-	6	l	air 15	500
+Blood Moon	Mra	0	-	0	0	inside	Weak to slash. You make food and potions inside. For all three Moons, bring a stab, a slash and a crush weapon.	60	100	0	100,0,100,500,500,500,500	5	-	-2	l	air 15	500
+Blue Moon	Mra	0	-	0	0	inside	Weak to crush. You make food and potions inside. For all three Moons, bring a stab, a slash and a crush weapon.	60	100	0	100,100,0,500,500,500,500	5	-	-5	l	air 15	500
+The Mimic	ARm	0	-	10	3	-	Only turns up in some elite and master clue caskets.	120	60	180	160,165,150,145,145,145,30	5	-	0	cm	-	230
+King Black Dragon	RMA	0	-	12	4	fire,poison	The way there goes through the Wilderness. Bring dragonfire protection.	240	240	0	40,90,90,70,70,40,80	5	dragon,fiery	0	s	water 50	240
+Chaos Fanatic	Rma	0	-	8	4	bag	Keep your bag full and he cannot take your weapon off.	220	200	0	260,260,250,50,80,80,280	1	-	0	m	-	225
+Crazy archaeologist	Amr	0	-	8	4	bag	Step away when he makes it rain books.	240	1	0	5,5,30,250,250,250,250	1	-	0	cr	-	225
+Scorpia	Amr	0	-	10	5	poison,lockpick,bind,bag	Freeze or kill her guardians before they heal her.	180	1	0	246,284,284,284,284,284,44	5	-	0	s	fire 35	200
+Chaos Elemental	RMA	0	-	10	5	bag	Keep your bag full and it cannot take your gear off.	270	270	0	70,70,70,70,70,70,70	3	-	0	crm	air 50	250
+Vet'ion	Mra	0	-	10	5	bag	You need the medium Wilderness Diary or a Vet'ion task. Weak to crush.	395	300	0	201,200,-10,270,270,270,250	3	undead	0	lm	-	255
+Calvar'ion	Mra	0	-	10	4	bag	You need the hard Wilderness Diary or a Vet'ion task. Weak to crush.	225	178	0	130,128,-10,211,211,211,198	3	undead	0	lm	-	150
+Venenatis	Mra	0	-	10	5	poison,bag	You need the medium Wilderness Diary or a Venenatis task. Weak to crush.	321	300	0	100,100,10,150,150,150,300	4	-	0	srm	fire 40	850
+Spindel	Mra	0	-	10	4	poison,bag	You need the hard Wilderness Diary or a Venenatis task. Weak to crush.	225	235	0	70,70,10,103,103,103,205	4	-	0	srm	fire 25	515
+Callisto	RAm	0	-	10	5	bind,bag	You need the medium Wilderness Diary or a Callisto task. A freeze keeps it off you.	225	140	0	150,130,125,50,50,50,0	5	-	0	crm	fire 30	1000
+Artio	RAm	0	-	10	4	bind,bag	You need the hard Wilderness Diary or a Callisto task. A freeze keeps it off you.	150	90	0	125,110,110,40,40,40,0	3	-	0	crm	-	450

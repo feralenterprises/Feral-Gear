@@ -1,0 +1,1775 @@
+IDs	Name	Slot or #stats ID	F2P	Quest	MinAtk	MinStr	MinDef	MinRange	MinMagic	MinPrayer	MinHP	MinSlayer	MinCombat	AtkStab	AtkSlash	AtkCrush	AtkRange	AtkMagic	Strength	RangedStrength	MagicPercent	Prayer	DefStab	DefSlash	DefCrush	DefRange	DefMagic	Ticks	Hands	Stances	Ammo IDs
+35	Excalibur	weapon		MERLINS_CRYSTAL	20									20	29	-2			25					3	2		1	5		sword
+74	Khazard helmet	head																					4	5	3
+75	Khazard armour	body																					9	11	10
+78	Ice arrows	ammunition																		16
+89	Boots of lightness	feet																					1	1	1
+278	Cattleprod	weapon												4	2	-4		1	3								1	4		dagger
+426	Priest gown	body	f2p																			3
+428	Priest gown	legs	f2p																			3
+538	Druid's robe	legs																				4
+540	Druid's robe top	body																				4
+542,20202,23306	Monk's robe	legs	f2p																			5
+544,20199,23303	Monk's robe top	body	f2p																			6
+546	Shade robe top	body	f2p																			5
+548	Shade robe	legs	f2p																			4
+577,7390,7392	Blue wizard robe	body	f2p															3									3
+579,7394,7396	Blue wizard hat	head	f2p															2									2
+581	Black robe	#577
+589	Gnome amulet	neck																					13	13	13
+598	Bronze fire arrow	ammunition																		7
+616	Beads of the dead	neck												1	1	1	1	1	1			1	1	1	1	1	1
+626	Pink boots	feet																						1	1
+628	Green boots	#626
+630	Blue boots	#626
+632	Cream boots	#626
+634	Turquoise boots	#626
+636	Pink robe top	body																						2	2
+638	Green robe top	#636
+640	Blue robe top	#636
+642	Cream robe top	#636
+644	Turquoise robe top	#636
+646	Pink robe bottoms	legs																						2	2
+648	Green robe bottoms	#646
+650	Blue robe bottoms	#646
+652	Cream robe bottoms	#646
+654	Turquoise robe bottoms	#646
+656	Pink hat	head																3									3
+658	Green hat	#656
+660	Blue hat	#656
+662	Cream hat	#656
+664	Turquoise hat	#656
+667	Blurite sword	weapon	f2p											9	14	-2			10					3	2			5		sword
+732	Holy water	weapon															6			12								4		thrown
+740	Blue hat (legends' quest)	head																2									2
+746	Dark dagger	weapon												5	3	-4		1									1	4		dagger
+747	Glowing dagger	#746
+767	Phoenix crossbow	weapon	f2p														6											6		crossbow	877
+772	Dramen staff	weapon												-1	-1	10		10	10				2	3	1		10	4		hammer
+775	Cooking gauntlets	hands												2	2	2			2				8	9	7
+776	Goldsmith gauntlets	#775
+777	Chaos gauntlets	#775
+778	Steel gauntlets	#775
+800	Bronze thrownaxe	weapon															4			5								5		thrown
+801	Iron thrownaxe	weapon															5			7								5		thrown
+802	Steel thrownaxe	weapon						5									8			11								5		thrown
+803	Mithril thrownaxe	weapon						20									12			16								5		thrown
+804	Adamant thrownaxe	weapon						30									17			23								5		thrown
+805	Rune thrownaxe	weapon						40									26			36								5		thrown
+806,812,5628,5635	Bronze dart	ammunition																		1
+807,813,5629,5636	Iron dart	ammunition																		2
+808,814,5630,5637	Steel dart	ammunition						5												3
+809,815,5632,5639	Mithril dart	ammunition						20												9
+810,816,5633,5640	Adamant dart	ammunition						30												17
+811,817,5634,5641	Rune dart	ammunition						40												26
+825,831,5642,5648	Bronze javelin	ammunition																		25
+826,832,5643,5649	Iron javelin	ammunition																		42
+827,833,5644,5650	Steel javelin	ammunition																		64
+828,834,5645,5651	Mithril javelin	ammunition																		85
+829,835,5646,5652	Adamant javelin	ammunition																		102
+830,836,5647,5653	Rune javelin	ammunition																		124
+837	Crossbow	#767
+839	Longbow	weapon	f2p														8											6	2	bow	882,884,33553,33559
+841	Shortbow	weapon	f2p														8											4	2	bow	882,884,33553,33559
+843	Oak shortbow	weapon	f2p					5									14											4	2	bow	882,884,886,33553,33559,33565
+845	Oak longbow	weapon	f2p					5									14											6	2	bow	882,884,886,33553,33559,33565
+847	Willow longbow	weapon	f2p					20									20											6	2	bow	882,884,886,888,33553,33559,33565,33571
+849	Willow shortbow	weapon	f2p					20									20											4	2	bow	882,884,886,888,33553,33559,33565,33571
+851	Maple longbow	weapon	f2p					30									29											6	2	bow	882,884,886,888,890,4160,33553,33559,33565,33571,33577,33601
+853	Maple shortbow	weapon	f2p					30									29											4	2	bow	882,884,886,888,890,4160,33553,33559,33565,33571,33577,33601
+855	Yew longbow	weapon						40									47											6	2	bow	882,884,886,888,890,892,4160,33553,33559,33565,33571,33577,33583,33601
+857	Yew shortbow	weapon						40									47											4	2	bow	882,884,886,888,890,892,4160,33553,33559,33565,33571,33577,33583,33601
+859	Magic longbow	weapon						50									69											6	2	bow	882,884,886,888,890,892,4160,21326,33553,33559,33565,33571,33577,33583,33589,33601
+861	Magic shortbow	weapon						50									69											4	2	bow	882,884,886,888,890,892,4160,21326,33553,33559,33565,33571,33577,33583,33589,33601
+863,871,5655,5662	Iron knife	weapon															5			4								3		thrown
+864,870,5654,5661	Bronze knife	weapon															4			3								3		thrown
+865,872,5656,5663	Steel knife	weapon						5									8			7								3		thrown
+866,873,5657,5664	Mithril knife	weapon						20									11			10								3		thrown
+867,875,5659,5666	Adamant knife	weapon						30									15			14								3		thrown
+868,876,5660,5667	Rune knife	weapon						40									25			24								3		thrown
+869,874,5658,5665	Black knife	weapon						10									10			8								3		thrown
+877,878,6061,6062	Bronze bolts	ammunition	f2p																	10
+879	Opal bolts	ammunition																		14
+880	Pearl bolts	ammunition																		48
+881	Barbed bolts	ammunition																		12
+882,883,5616,5622	Bronze arrow	ammunition	f2p																	7
+884,885,5617,5623	Iron arrow	#877
+886,887,5618,5624	Steel arrow	ammunition	f2p																	16
+888,889,5619,5625	Mithril arrow	ammunition	f2p																	22
+890,891,5620,5626	Adamant arrow	ammunition	f2p																	31
+892,893,5621,5627	Rune arrow	ammunition																		49
+942	Bronze fire arrow (lit)	#598
+975	Machete	weapon													6	-2			5									5		sword
+1007	Red cape	cape	f2p																					1	1	2
+1017	Wizard hat	#579
+1019	Black cape	#1007
+1021	Blue cape	#1007
+1023	Yellow cape	#1007
+1027	Green cape	#1007
+1029	Purple cape	#1007
+1031	Orange cape	#1007
+1033	Zamorak monk bottom	legs	f2p															2				3					3
+1035	Zamorak monk top	body	f2p															2				3					3
+1052	Cape of legends	cape																					7	7	7	7	7
+1059	Leather gloves	hands	f2p																					1	2
+1061	Leather boots	feet	f2p																					1	1
+1063	Leather vambraces	hands	f2p														4						2	2	1
+1065	Green d'hide vambraces	hands	f2p					40									8	-10					1	2	2		2
+1067,12227,12237	Iron platelegs	legs	f2p														-11	-21					11	10	10	10	-4
+1069,20172,20187	Steel platelegs	legs	f2p				5										-11	-21					17	16	15	16	-4
+1071,12279,12289	Mithril platelegs	legs	f2p				20										-11	-21					24	22	20	22	-4
+1073,2601,2609	Adamant platelegs	legs	f2p				30										-11	-21					33	31	29	31	-4
+1075,12207,12217	Bronze platelegs	legs	f2p														-11	-21					8	7	6	7	-4
+1077,2585,2593	Black platelegs	legs	f2p				10										-11	-21					21	20	19	20	-4
+1079,2617,2625	Rune platelegs	legs	f2p				40										-11	-21					51	49	47	49	-4
+1081,12229,12239	Iron plateskirt	#1067
+1083,20175,20190	Steel plateskirt	#1069
+1085,12285,12295	Mithril plateskirt	#1071
+1087,12209,12219	Bronze plateskirt	#1075
+1089,3472,3473	Black plateskirt	#1077
+1091,3474,3475	Adamant plateskirt	#1073
+1093,3476,3477	Rune plateskirt	#1079
+1095,23384	Leather chaps	legs	f2p														4						2	2	1
+1097,7366,7368	Studded chaps	legs	f2p					20									6	-5					15	16	17	16	6
+1099,7378,7380	Green d'hide chaps	legs	f2p					40									8	-10					12	15	18	17	8
+1101	Iron chainbody	body	f2p															-15					10	15	19	12	-3
+1103	Bronze chainbody	body	f2p															-15					7	11	13	9	-3
+1105	Steel chainbody	body	f2p				5											-15					17	25	30	19	-3
+1107	Black chainbody	body	f2p				10											-15					22	32	39	24	-3
+1109	Mithril chainbody	body	f2p				20											-15					25	35	42	27	-3
+1111	Adamant chainbody	body	f2p				30											-15					36	50	61	38	-3
+1113	Rune chainbody	body	f2p				40											-15					63	72	78	65	-3
+1115,12225,12235	Iron platebody	body	f2p														-15	-30					21	20	12	20	-6
+1117,12205,12215	Bronze platebody	body	f2p														-15	-30					15	14	9	14	-6
+1119,20169,20184	Steel platebody	body	f2p				5										-15	-30					32	31	24	31	-6
+1121,12277,12287	Mithril platebody	body	f2p				20										-15	-30					46	44	38	44	-6
+1123,2599,2607,23392,23395,23398,23401,23404	Adamant platebody	body	f2p				30										-15	-30					65	63	55	63	-6
+1125,2583,2591,23366,23369,23372,23375,23378	Black platebody	body	f2p				10										-15	-30					41	40	30	40	-6
+1127,2615,2623,23209,23212,23215,23218,23221	Rune platebody	body	f2p	DRAGON_SLAYER_I			40										-15	-30					82	80	72	80	-6
+1129,23381	Leather body	body	f2p														2	-2					8	9	10	9	4
+1131	Hardleather body	body	f2p				10										8	-4					12	15	18	15	6
+1133,7362,7364	Studded body	body	f2p				20	20									8	-4					18	25	22	25	8
+1135,7370,7372	Green d'hide body	body	f2p	DRAGON_SLAYER_I			40	40									15	-15					18	27	24	35	20
+1137	Iron med helm	head	f2p															-3					4	5	3	4	-1
+1139	Bronze med helm	head	f2p															-3					3	4	2	3	-1
+1141	Steel med helm	head	f2p				5											-3					7	8	6	7	-1
+1143	Mithril med helm	head	f2p				20											-3					10	11	9	10	-1
+1145	Adamant med helm	head	f2p				30											-3					14	15	13	14	-1
+1147	Rune med helm	head	f2p				40											-3					22	23	21	22	-1
+1149,28057	Dragon med helm	head					60											-3					33	35	32	34	-1
+1151	Black med helm	head	f2p				10											-3					9	10	8	9	-1
+1153,12231,12241	Iron full helm	head	f2p														-3	-6					6	7	5	6	-1
+1155,12211,12221	Bronze full helm	head	f2p														-3	-6					4	5	3	4	-1
+1157,20178,20193	Steel full helm	head	f2p				5										-3	-6					9	10	7	9	-1
+1159,12283,12293	Mithril full helm	head	f2p				20										-3	-6					13	14	11	13	-1
+1161,2605,2613	Adamant full helm	head	f2p				30										-3	-6					19	21	16	19	-1
+1163,2619,2627	Rune full helm	head	f2p				40										-3	-6					30	32	27	30	-1
+1165,2587,2595	Black full helm	head	f2p				10										-3	-6					12	13	10	12	-1
+1167	Leather cowl	head	f2p														1						2	3	4	3	2
+1169	Coif	head	f2p					20									2	-1					4	6	8	4	4
+1171,20166	Wooden shield	shield	f2p																				4	5	3	4	1
+1173	Bronze sq shield	shield	f2p															-6					5	6	4	5
+1175	Iron sq shield	shield	f2p															-6					8	9	7	8
+1177	Steel sq shield	shield	f2p				5											-6					12	13	11	12
+1179	Black sq shield	shield	f2p				10											-6					15	16	14	15
+1181	Mithril sq shield	shield	f2p				20											-6					17	19	15	17
+1183	Adamant sq shield	shield	f2p				30											-6					24	26	22	24
+1185	Rune sq shield	shield	f2p				40											-6					38	40	36	38
+1187,12418,28059	Dragon sq shield	shield					60											-6					50	52	48	50
+1189	Bronze kiteshield	shield	f2p														-3	-8					5	7	6	6	-1
+1191	Iron kiteshield	shield	f2p														-3	-8					8	10	9	9	-1
+1193,8746,8748,8750,8752,8754,8756,8758,8760,8762,8764,8766,8768,8770,8772,8774,8776	Steel kiteshield	shield	f2p				5										-3	-8					13	15	14	14	-1
+1195	Black kiteshield	shield	f2p				10										-3	-8					17	19	18	18	-1
+1197	Mithril kiteshield	shield	f2p				20										-3	-8					18	22	20	20	-1
+1199,22127,22129,22131,22133,22135,22137,22139,22141,22143,22145,22147,22149,22151,22153,22155,22157	Adamant kiteshield	shield	f2p				30										-3	-8					27	31	29	29	-1
+1201,8714,8716,8718,8720,8722,8724,8726,8728,8730,8732,8734,8736,8738,8740,8742,8744	Rune kiteshield	shield	f2p				40										-3	-8					44	48	46	46	-1
+1203,1219,5668,5686	Iron dagger	weapon	f2p											5	3	-4		1	4								1	4		dagger
+1205,1221,5670,5688	Bronze dagger	weapon	f2p											4	2	-4		1	3								1	4		dagger
+1207,1223,5672,5690	Steel dagger	weapon	f2p		5									8	4	-4		1	7								1	4		dagger
+1209,1225,5674,5692	Mithril dagger	weapon	f2p		20									11	5	-4		1	10								1	4		dagger
+1211,1227,5676,5694	Adamant dagger	weapon	f2p		30									15	8	-4		1	14								1	4		dagger
+1213,1229,5678,5696	Rune dagger	weapon	f2p		40									25	12	-4		1	24								1	4		dagger
+1215,1231,5680,5698,28019,28021,28023,28025	Dragon dagger	weapon			60									40	25	-4		1	40								1	4		dagger
+1217,1233,5682,5700	Black dagger	weapon	f2p		10									10	5	-4		1	7								1	4		dagger
+1237,1251,3170,5704,5718	Bronze spear	weapon												5	5	5			6				1	1				4	2	spear
+1239,1253,3171,5706,5720	Iron spear	weapon												8	8	8			10				1	1				4	2	spear
+1241,1255,3172,5708,5722	Steel spear	weapon			5									12	12	12			12				1	1				4	2	spear
+1243,1257,3173,5710,5724	Mithril spear	weapon			20									17	17	17			18				1	1				4	2	spear
+1245,1259,3174,5712,5726	Adamant spear	weapon			30									24	24	24			28				1	1				4	2	spear
+1247,1261,3175,5714,5728	Rune spear	weapon			40									36	36	36			42				1	1				4	2	spear
+1249,1263,3176,5716,5730,28041,28043,28045,28047	Dragon spear	weapon			60									55	55	55			60				5	5	5	5	5	4	2	spear
+1265	Bronze pickaxe	weapon	f2p											4	-2	2			5					1				5		pickaxe
+1267,11721	Iron pickaxe	weapon	f2p											5	-2	3			7					1				5		pickaxe
+1269	Steel pickaxe	weapon	f2p		5									8	-2	6			9					1				5		pickaxe
+1271	Adamant pickaxe	weapon	f2p		30									17	-2	15			19					1				5		pickaxe
+1273,11720	Mithril pickaxe	weapon	f2p		20									12	-2	10			13					1				5		pickaxe
+1275,11719	Rune pickaxe	weapon	f2p		40									26	-2	24			29					1				5		pickaxe
+1277	Bronze sword	weapon	f2p											4	3	-2			5					2	1			4		dagger
+1279	Iron sword	weapon	f2p											6	4	-2			7					2	1			4		dagger
+1281	Steel sword	weapon	f2p		5									11	8	-2			12					2	1			4		dagger
+1283	Black sword	weapon	f2p		10									14	10	-2			12					2	1			4		dagger
+1285	Mithril sword	weapon	f2p		20									16	11	-2			17					2	1			4		dagger
+1287	Adamant sword	weapon	f2p		30									23	18	-2			24					2	1			4		dagger
+1289	Rune sword	weapon	f2p		40									38	26	-2			39					2	1			4		dagger
+1291	Bronze longsword	weapon	f2p											4	5	-2			7					3	2			5		sword
+1293	Iron longsword	weapon	f2p											6	8	-2			10					3	2			5		sword
+1295	Steel longsword	weapon	f2p		5									9	14	-2			16					3	2			5		sword
+1297	Black longsword	weapon	f2p		10									13	18	-2			16					3	2			5		sword
+1299	Mithril longsword	weapon	f2p		20									15	20	-2			22					3	2			5		sword
+1301	Adamant longsword	weapon	f2p		30									20	29	-2			31					3	2			5		sword
+1303	Rune longsword	weapon	f2p		40									38	47	-2			49					3	2			5		sword
+1305,28033	Dragon longsword	weapon			60									58	69	-2			71					3	2			5		sword
+1307	Bronze 2h sword	weapon	f2p											-4	9	8		-4	10							-1		7	2	axe
+1309	Iron 2h sword	weapon	f2p											-4	13	10		-4	14							-1		7	2	axe
+1311	Steel 2h sword	weapon	f2p		5									-4	21	16		-4	22							-1		7	2	axe
+1313	Black 2h sword	weapon	f2p		10									-4	27	21		-4	26							-1		7	2	axe
+1315	Mithril 2h sword	weapon	f2p		20									-4	30	24		-4	31							-1		7	2	axe
+1317	Adamant 2h sword	weapon	f2p		30									-4	43	30		-4	44							-1		7	2	axe
+1319	Rune 2h sword	weapon	f2p		40									-4	69	50		-4	70							-1		7	2	axe
+1321	Bronze scimitar	weapon	f2p											1	7	-2			6					1				4		sword
+1323	Iron scimitar	weapon	f2p											2	10	-2			9					1				4		sword
+1325	Steel scimitar	weapon	f2p		5									3	15	-2			14					1				4		sword
+1327	Black scimitar	weapon	f2p		10									4	19	-2			14					1				4		sword
+1329	Mithril scimitar	weapon	f2p		20									5	21	-2			20					1				4		sword
+1331	Adamant scimitar	weapon	f2p		30									6	29	-2			28					1				4		sword
+1333,23330,23332,23334	Rune scimitar	weapon	f2p		40									7	45	-2			44					1				4		sword
+1335	Iron warhammer	weapon	f2p											-4	-4	11		-4	11									6		hammer
+1337	Bronze warhammer	weapon	f2p											-4	-4	10		-4	8									6		hammer
+1339	Steel warhammer	weapon	f2p			5								-4	-4	18		-4	18									6		hammer
+1341	Black warhammer	weapon	f2p			10								-4	-4	22		-4	22									6		hammer
+1343	Mithril warhammer	weapon	f2p			20								-4	-4	25		-4	27									6		hammer
+1345	Adamant warhammer	weapon	f2p			30								-4	-4	35		-4	39									6		hammer
+1347	Rune warhammer	weapon	f2p			40								-4	-4	53		-4	62									6		hammer
+1349	Iron axe	weapon	f2p											-2	5	3			7					1				5		axe
+1351	Bronze axe	weapon	f2p											-2	4	2			5					1				5		axe
+1353	Steel axe	weapon	f2p		5									-2	8	6			9					1				5		axe
+1355	Mithril axe	weapon	f2p		20									-2	12	10			13					1				5		axe
+1357	Adamant axe	weapon	f2p		30									-2	17	15			19					1				5		axe
+1359	Rune axe	weapon	f2p		40									-2	26	24			29					1				5		axe
+1361	Black axe	weapon	f2p		10									-2	10	8			12					1				5		axe
+1363	Iron battleaxe	weapon	f2p											-2	8	5			13							-1		6		axe
+1365	Steel battleaxe	weapon	f2p		5									-2	16	11			20							-1		6		axe
+1367	Black battleaxe	weapon	f2p		10									-2	20	15			24							-1		6		axe
+1369	Mithril battleaxe	weapon	f2p		20									-2	22	17			29							-1		6		axe
+1371	Adamant battleaxe	weapon	f2p		30									-2	31	26			41							-1		6		axe
+1373	Rune battleaxe	weapon	f2p		40									-2	48	43			64							-1		6		axe
+1375	Bronze battleaxe	weapon	f2p											-2	6	3			9							-1		6		axe
+1377,28037	Dragon battleaxe	weapon		HEROES_QUEST	60									-2	70	65			85							-1		6		axe
+1379	Staff	weapon	f2p												-1	7		4	3				2	3	1		4	5		staff
+1381	Staff of air	weapon	f2p												-1	7		10	3				2	3	1		10	5		staff
+1383	Staff of water	#1381
+1385	Staff of earth	weapon	f2p											1	-1	9		10	5				2	3	1		10	5		staff
+1387	Staff of fire	weapon	f2p											3	-1	9		10	6				2	3	1		10	5		staff
+1389	Magic staff	weapon	f2p											2	-1	10		10	7				2	3	1		10	5		staff
+1391	Battlestaff	weapon			30				30					7	-1	25		12	32				2	3	1		12	5		staff
+1393	Fire battlestaff	weapon			30				30					7	-1	28		12	35				2	3	1		12	5		staff
+1395	Water battlestaff	#1393
+1397	Air battlestaff	#1393
+1399	Earth battlestaff	#1393
+1401	Mystic fire staff	weapon			40				40					10	-1	40		14	50				2	3	1		14	5		staff
+1403	Mystic water staff	#1401
+1405	Mystic air staff	#1401
+1407	Mystic earth staff	#1401
+1409,1410,33330,33333	Iban's staff	weapon			50				50					10	-1	40		10	50				2	3	1		10	5		staff
+1419	Scythe	weapon	f2p											3	8	3			10					3	1			7	2	axe
+1420	Iron mace	weapon	f2p											4	-2	9			7			1						4		mace
+1422	Bronze mace	weapon	f2p											1	-2	6			5			1						4		mace
+1424	Steel mace	weapon	f2p		5									7	-2	13			11			2						4		mace
+1426	Black mace	weapon	f2p		10									8	-2	16			13			2						4		mace
+1428	Mithril mace	weapon	f2p		20									11	-2	18			16			3						4		mace
+1430	Adamant mace	weapon	f2p		30									13	-2	25			23			3						4		mace
+1432	Rune mace	weapon	f2p		40									20	-2	39			36			4						4		mace
+1434,28027	Dragon mace	weapon		HEROES_QUEST	60									40	-2	60			55			5						4		mace
+1478	Amulet of accuracy	neck	f2p											4	4	4	4	4
+1495	Klank's gauntlets	#775
+1540,11710	Anti-dragon shield	shield	f2p																				7	9	8	8	2
+1580	Ice gloves	hands																						3	4	2
+1704,1706,1708,1710,1712,10362,11976,11978	Amulet of glory	neck												10	10	10	10	10	6			3	3	3	3	3	3
+1718	Holy symbol	neck	f2p																			8	2	2	2	2	2
+1724	Unholy symbol	neck												2	2	2	2	2				8
+1725	Amulet of strength	neck	f2p																10
+1727,10366	Amulet of magic	neck	f2p															10
+1729,23309	Amulet of defence	neck	f2p																				7	7	7	7	7
+1731,23354	Amulet of power	neck	f2p											6	6	6	6	6	6			1	6	6	6	6	6
+2402,6745	Silverlight	weapon	f2p											9	14	-2			12					3	2		1	5		sword
+2405	Carnillean armour	body																					20	14	8
+2412	Saradomin cape	cape							60									10					1	1	2		10
+2413	Guthix cape	#2412
+2414	Zamorak cape	#2412
+2415	Saradomin staff	weapon							60					-1	-1	6		6	2				2	3	1		6	4		staff
+2416	Guthix staff	#2415
+2417	Zamorak staff	#2415
+2460	Assorted flowers	weapon												-100	-100	-50			-10									4		hammer
+2462	Red flowers	#2460
+2464	Blue flowers	#2460
+2466	Yellow flowers	#2460
+2468	Purple flowers	#2460
+2470	Orange flowers	#2460
+2472	Mixed flowers	#2460
+2474	White flowers	#2460
+2476	Black flowers	#2460
+2487	Blue d'hide vambraces	hands						50									9	-10					2	3	3		4
+2489	Red d'hide vambraces	hands						60									10	-10					3	4	4		6
+2491	Black d'hide vambraces	hands						70									11	-10					4	5	5		8
+2493,7382,7384	Blue d'hide chaps	legs						50									11	-10					13	16	20	20	14
+2495,12329,12333	Red d'hide chaps	legs						60									14	-10					15	18	22	20	18
+2497,12383,12387	Black d'hide chaps	legs						70									17	-10					18	20	26	26	23
+2499,7374,7376	Blue d'hide body	body					40	50									20	-15					23	30	30	40	28
+2501,12327,12331	Red d'hide body	body					40	60									25	-15					26	34	36	45	36
+2503,12381,12385	Black d'hide body	body					40	70									30	-15					30	38	45	50	45
+2532	Iron fire arrow	ammunition																		10
+2533	Iron fire arrow (lit)	#2532
+2534	Steel fire arrow	#78
+2535	Steel fire arrow (lit)	#78
+2536	Mithril fire arrow	ammunition																		22
+2537	Mithril fire arrow (lit)	#2536
+2538	Adamant fire arrow	ammunition																		31
+2539	Adamant fire arrow (lit)	#2538
+2540	Rune fire arrow	#892
+2541	Rune fire arrow (lit)	#892
+2577	Ranger boots	feet						40									8	-10					2	3	4		2
+2579	Wizard boots	feet							20									4									4
+2581	Robin hood hat	head						40									8	-10					4	6	8	4	4
+2589,2597	Black kiteshield (t)	shield	f2p				10										-2	-8					17	19	18	18	-1
+2603,2611	Adamant kiteshield (t)	shield	f2p				30										-2	-8					27	31	29	29	-1
+2621,2629	Rune kiteshield (g)	shield	f2p				40										-2	-8					44	48	46	46	-1
+2653	Zamorak platebody	body	f2p				40										-15	-30				1	82	80	72	80	-6
+2655	Zamorak platelegs	legs	f2p				40										-11	-21				1	51	49	47	49	-4
+2657	Zamorak full helm	head	f2p				40										-3	-6				1	30	32	27	30	-1
+2659	Zamorak kiteshield	shield	f2p				40										-2	-8				1	44	48	46	46	-1
+2661	Saradomin platebody	#2653
+2663	Saradomin platelegs	#2655
+2665	Saradomin full helm	#2657
+2667	Saradomin kiteshield	#2659
+2669	Guthix platebody	#2653
+2671	Guthix platelegs	#2655
+2673	Guthix full helm	#2657
+2675	Guthix kiteshield	#2659
+2866	Ogre arrow	#2536
+2883	Ogre bow	weapon						30									38											8	2	bow	2866,4773,4778,4783,4788,4793
+2890	Elemental shield	shield																									6
+2894	Grey boots	#1061
+2896	Grey robe top	#636
+2898	Grey robe bottoms	#646
+2900	Grey hat	#656
+2902	Grey gloves	#1059
+2904	Red boots	#1061
+2906	Red robe top	#636
+2908	Red robe bottoms	#646
+2910	Red hat	#656
+2912	Red gloves	#1059
+2914	Yellow boots	#1061
+2916	Yellow robe top	#636
+2918	Yellow robe bottoms	#646
+2920	Yellow hat	#656
+2922	Yellow gloves	#1059
+2924	Teal boots	#1061
+2926	Teal robe top	#636
+2928	Teal robe bottoms	#646
+2930	Teal hat	#656
+2932	Teal gloves	#1059
+2934	Purple boots	#1061
+2936	Purple robe top	#636
+2938	Purple robe bottoms	#646
+2940	Purple hat	#656
+2942	Purple gloves	#1059
+2952	Wolfbane	weapon												11	5	-4		1	10			5					1	4		dagger
+2961	Silver sickle	weapon																	1					1	1	1	1	5		sword
+2963	Silver sickle (b)	weapon																	1			5		1	1	1	1	5		sword
+2997	Pirate's hook	hands																					1	5	3
+3053,21198	Lava battlestaff	#1393
+3054,21200	Mystic lava staff	#1401
+3093,3094,5631,5638	Black dart	ammunition						10												6
+3095	Bronze claws	weapon												3	4	-4			5				1	2	1			4	2	sword
+3096	Iron claws	weapon												4	6	-4			7				2	3	1			4	2	sword
+3097	Steel claws	weapon			5									8	11	-4			12				3	6	2			4	2	sword
+3098	Black claws	weapon			10									10	14	-4			14				4	7	2			4	2	sword
+3099	Mithril claws	weapon			20									11	16	-4			17				4	8	2			4	2	sword
+3100	Adamant claws	weapon			30									18	23	-4			24				6	12	3			4	2	sword
+3101	Rune claws	weapon			40									26	38	-4			39				10	19	5			4	2	sword
+3105,23413	Climbing boots	feet																	2					2	2
+3107	Spiked boots	#3105
+3122	Granite shield	shield				50	50										-8	-12					40	42	38	65
+3140,12414,28065	Dragon chainbody	body					60											-15					81	93	98	82	-3
+3190	Bronze halberd	weapon												7	8			-4	8				-1	1	2			7	2	halberd
+3192	Iron halberd	weapon												9	12			-4	12				-1	1	2			7	2	halberd
+3194	Steel halberd	weapon			5									14	19			-4	20				-1	1	2			7	2	halberd
+3196	Black halberd	weapon			10	5								19	25			-4	20				-1	2	3			7	2	halberd
+3198	Mithril halberd	weapon			20	10								22	28			-4	29				-1	2	4			7	2	halberd
+3200	Adamant halberd	weapon			30	15								28	41			-4	42				-1	3	4			7	2	halberd
+3202	Rune halberd	weapon			40	20								48	67			-4	68				-1	4	5			7	2	halberd
+3204,28049	Dragon halberd	weapon		REGICIDE	60	30								70	95			-4	89				-1	4	5			7	2	halberd
+3327	Myre snelm	head															-1	-3					7	8	6	7	-1
+3329	Blood'n'tar snelm	#3327
+3331	Ochre snelm	#3327
+3333	Bruise blue snelm	#3327
+3335	Broken bark snelm	#3327
+3337	Pointed myre snelm	#3327
+3339	Pointed blood'n'tar snelm	#3327
+3341	Pointed ochre snelm	#3327
+3343	Pointed bruise blue snelm	#3327
+3385	Splitbark helm	head					40		40								-2	3					10	9	11		3
+3387	Splitbark body	body					40		40								-10	10					36	26	42		15
+3389	Splitbark legs	legs					40		40								-7	7					22	20	25		10
+3391	Splitbark gauntlets	hands					40		40								-1	2					3	2	4		2
+3393	Splitbark boots	feet					40		40								-1	2					3	2	4		2
+3478	Zamorak plateskirt	#2655
+3479	Saradomin plateskirt	#2655
+3480	Guthix plateskirt	#2655
+3481	Gilded platebody	body	f2p				40										-15	-30					82	80	72	80	-6
+3483	Gilded platelegs	#1079
+3485	Gilded plateskirt	#1079
+3486	Gilded full helm	#1163
+3488	Gilded kiteshield	#1201
+3748	Fremennik helm	head					30										-2	-6					19	21	16	19	-1
+3749	Archer helm	head		THE_FREMENNIK_TRIALS			45							-5	-5	-5	6	-5					6	8	10	6	6
+3751	Berserker helm	head		THE_FREMENNIK_TRIALS			45										-5	-5	3				31	29	33	30
+3753	Warrior helm	head		THE_FREMENNIK_TRIALS			45								5		-5	-5					31	33	29	30
+3755	Farseer helm	head		THE_FREMENNIK_TRIALS			45							-5	-5	-5	-5	6					8	10	12		6
+3757	Fremennik blade	weapon			30									6	29	-2			28					1				4		sword
+3758	Fremennik shield	shield					30										-2	-8					27	31	29	29	-1
+3759	Fremennik cyan cloak	cape																						1	1	2
+3761	Fremennik brown cloak	#3759
+3763	Fremennik blue cloak	#3759
+3765	Fremennik green cloak	#3759
+3767	Fremennik brown shirt	#636
+3769	Fremennik grey shirt	#636
+3771	Fremennik beige shirt	#636
+3773	Fremennik red shirt	#636
+3775	Fremennik blue shirt	#636
+3777	Fremennik red cloak	#3759
+3779	Fremennik grey cloak	#3759
+3781	Fremennik yellow cloak	#3759
+3783	Fremennik teal cloak	#3759
+3785	Fremennik purple cloak	#3759
+3787	Fremennik pink cloak	#3759
+3789	Fremennik black cloak	#3759
+3791	Fremennik boots	#626
+3793	Fremennik robe	#636
+3795	Fremennik skirt	#646
+3797	Fremennik hat	#656
+3799	Fremennik gloves	hands																						1	2
+3839,3841,3843,12607,12609,12611	Damaged book	shield																				5
+3840,26496	Holy book	shield		HORROR_FROM_THE_DEEP																		5	8	8	8	8	8
+3842,26498	Unholy book	shield		HORROR_FROM_THE_DEEP										8	8	8	8	8				5
+3844,26488	Book of balance	shield		HORROR_FROM_THE_DEEP										4	4	4	4	4				5	4	4	4	4	4
+3899	Iron sickle	#2961
+4068	Decorative sword (red)	weapon	f2p		5									13	18	-2			16					3	2			5		sword
+4069	Decorative armour (red platebody)	#1119
+4070,11893	Decorative armour (red platelegs)	#1069
+4071	Decorative helm (red)	#1141
+4072	Decorative shield (red)	#1193
+4081	Salve amulet	neck																				3	3	3	3
+4086	Trollweiss	#2460
+4087,12415,28061	Dragon platelegs	legs					60										-11	-21					68	66	63	65	-4
+4089,26531	Mystic hat	head					20		40									4									4
+4091,26533	Mystic robe top	body					20		40									20									20
+4093,26535	Mystic robe bottom	legs					20		40									15									15
+4095,26537	Mystic gloves	hands					20		40									3									3
+4097,26539	Mystic boots	feet					20		40									3									3
+4099	Mystic hat (dark)	#4089
+4101	Mystic robe top (dark)	#4091
+4103	Mystic robe bottom (dark)	#4093
+4105	Mystic gloves (dark)	#4095
+4107	Mystic boots (dark)	#4097
+4109	Mystic hat (light)	#4089
+4111	Mystic robe top (light)	#4091
+4113	Mystic robe bottom (light)	#4093
+4115	Mystic gloves (light)	#4095
+4117	Mystic boots (light)	#4097
+4119	Bronze boots	feet															-1	-3					1	2	3
+4121	Iron boots	feet															-1	-3					2	3	4
+4123	Steel boots	feet					5										-1	-3					5	6	7
+4125	Black boots	feet					10										-1	-3					7	8	9
+4127	Mithril boots	feet					20										-1	-3					8	9	10
+4129	Adamant boots	feet					30										-1	-3	1				10	11	12
+4131	Rune boots	feet					40										-1	-3	2				12	13	14
+4151,12773,12774,26482	Abyssal whip	weapon			70										82				82									4		whip
+4153,12848,24225,24227	Granite maul	weapon			50	50										81			79									7	2	hammer
+4156	Mirror shield	shield					20					25											10	15	5	10	5
+4158	Leaf-bladed spear	weapon			50							55		47	42	36			50				1	1				5	2	spear
+4160	Broad arrows	ammunition						50				55								28
+4164	Facemask	head										10
+4170	Slayer's staff	weapon							50			55		7	-1	25		12	35				2	3	1		10	4		staff
+4236	Signed oak bow	weapon															14											6	2	bow	882,884,886,33553,33559,33565
+4298	Ham shirt	#636
+4300	Ham robe	#646
+4302	Ham hood	head																						1	2	1
+4304	Ham cloak	#3759
+4308	Ham gloves	#3799
+4310	Ham boots	#626
+4502	Bearhead	head															-3	-3					12	14	10	9	7
+4503	Decorative sword (white)	#1299
+4504	Decorative armour (white platebody)	#1121
+4505,11894	Decorative armour (white platelegs)	#1071
+4506	Decorative helm (white)	#1143
+4507	Decorative shield (white)	#1197
+4508,24157	Decorative sword (gold)	#1301
+4509,24158	Decorative armour (gold platebody)	#1123
+4510,11895,24159,24162	Decorative armour (gold platelegs)	#1073
+4511,24160	Decorative helm (gold)	#1145
+4512,24161	Decorative shield (gold)	#1199
+4513,4515	Castlewars hood	head	f2p																					1	2	1
+4514,4516	Castlewars cloak	#1007
+4551	Spiny helmet	head					5										-2	-6					9	10	7	9	-1
+4565	Easter basket	weapon	f2p											-100	-100	-50			-10									4		hammer
+4566	Rubber chicken	#4565
+4567	Gold helmet	head					30																	10	20	10
+4580,4582,4584,5734,5736	Black spear	weapon			10									15	15	15			16				1	1				4	2	spear
+4585,12416,28063	Dragon plateskirt	#4087
+4587,20000,28031	Dragon scimitar	weapon		MONKEY_MADNESS_I	60									8	67	-2			66					1				4		sword
+4599	Oak blackjack	weapon																	2									4		hammer
+4600	Willow blackjack	weapon																	8									4		hammer
+4675	Ancient staff	weapon			50				50					10	-1	40		15	50			-1	2	3	1		15	4		staff
+4708,4856,4857,4858,4859	Ahrim's hood	head					70		70								-2	6			1		15	13	16		6
+4710,4862,4863,4864,4865	Ahrim's staff	weapon			70				70					12	-1	65		15	68		5		3	5	2		15	6		staff
+4712,4868,4869,4870,4871	Ahrim's robetop	body					70		70								-10	30			1		52	37	63		30
+4714,4874,4875,4876,4877	Ahrim's robeskirt	legs					70		70								-7	22			1		33	30	36		22
+4716,4880,4881,4882,4883	Dharok's helm	head					70										-1	-3					45	48	44	51	-1
+4718,4886,4887,4888,4889	Dharok's greataxe	weapon			70	70								-4	103	95		-4	105							-1		7	2	axe
+4720,4892,4893,4894,4895	Dharok's platebody	body					70										-10	-30					122	120	107	132	-6
+4722,4898,4899,4900,4901	Dharok's platelegs	legs					70										-11	-21					85	82	83	92	-4
+4724,4904,4905,4906,4907	Guthan's helm	head					70										-2	-6					55	58	54	62	-1
+4726,4910,4911,4912,4913	Guthan's warspear	weapon			70									75	75	75			75				7	7	7			5	2	spear
+4728,4916,4917,4918,4919	Guthan's platebody	#4720
+4730,4922,4923,4924,4925	Guthan's chainskirt	legs					70										-11	-14					75	72	73	82	-4
+4732,4928,4929,4930,4931	Karil's coif	head					70	70									7	-1					6	9	12	10	6
+4734,4934,4935,4936,4937	Karil's crossbow	weapon						70									84											4	2	crossbow	4740
+4736,4940,4941,4942,4943	Karil's leathertop	body					70	70									30	-15					47	42	50	57	65
+4738,4946,4947,4948,4949	Karil's leatherskirt	legs					70	70									17	-10					26	20	28	33	35
+4740	Bolt rack	ammunition																		55
+4745,4952,4953,4954,4955	Torag's helm	#4724
+4747,4958,4959,4960,4961	Torag's hammers	weapon			70	70								-4	-4	85		-4	72									5	2	hammer
+4749,4964,4965,4966,4967	Torag's platebody	#4720
+4751,4970,4971,4972,4973	Torag's platelegs	#4722
+4753,4976,4977,4978,4979	Verac's helm	head					70										-2	-6				3	55	58	54	56
+4755,4982,4983,4984,4985	Verac's flail	weapon			70									68	-2	82			72			6						5	2	mace
+4757,4988,4989,4990,4991	Verac's brassard	body					70										-2	-6				5	81	95	85	81
+4759,4994,4995,4996,4997	Verac's plateskirt	legs					70										-11	-21				4	85	82	83	84
+4773	Bronze brutal	ammunition																		11
+4778	Iron brutal	ammunition																		13
+4783	Steel brutal	ammunition																		19
+4788	Black brutal	#2536
+4793	Mithril brutal	ammunition																		34
+4798	Adamant brutal	ammunition																		45
+4803	Rune brutal	ammunition																		60
+4827	Comp ogre bow	weapon						30									38											5	2	bow	2866,4773,4778,4783,4788,4793,4798,4803
+5014,5013	Mining helmet	head															-1	-3					4	5	3	4	-1
+5016	Bone spear	weapon												11	11	11			13				1	1				6		spear
+5018	Bone club	weapon												-4	-4	16		-4	15									6		hammer
+5553	Rogue top	body																					10	10	10	10	10
+5554	Rogue mask	head																					5	5	5	5	5
+5555	Rogue trousers	legs																					7	7	7	7	7
+5556	Rogue gloves	hands																					2	2	2	2	2
+5557	Rogue boots	feet																					2	2	2	2	2
+5574	Initiate sallet	head					20			10							-3	-6				3	13	14	11	13	-1
+5575	Initiate hauberk	body					20			10							-15	-30				6	46	44	38	44	-6
+5576	Initiate cuisse	legs					20			10							-11	-21				5	24	22	20	22	-4
+6068	Mourner gloves	#3799
+6069	Mourner boots	#626
+6106	Ghostly boots	feet																2									2
+6107	Ghostly robe	body																5									5
+6108	Ghostly robe	legs																4									4
+6109	Ghostly hood	#656
+6110	Ghostly gloves	hands																2									2
+6111	Ghostly cloak	cape																5									5
+6128	Rock-shell helm	head					40										-2	-6					30	32	27	30	-1
+6129	Rock-shell plate	body					40										-10	-30					82	80	72	80	-6
+6130	Rock-shell legs	legs					40										-7	-21					51	49	47	49	-4
+6131	Spined helm	head					40	40						-6	-6	-6	6	-6					6	6	6		6
+6133	Spined body	body					40	40									15	-15					40	32	45	40	20
+6135	Spined chaps	legs					40	40									8	-10					22	16	24	22	8
+6137	Skeletal helm	head					40		40								-2	2					10	9	11		3
+6139	Skeletal top	body					40		40								-10	8					35	25	42		15
+6141	Skeletal bottoms	legs					40		40								-7	6					22	20	24		10
+6143	Spined boots	#626
+6145	Rock-shell boots	#626
+6147	Skeletal boots	#626
+6149	Spined gloves	#3799
+6151	Rock-shell gloves	#3799
+6153	Skeletal gloves	#3799
+6235,6215,6217,6219,6221,6223,6225,6227,6229,6231,6233,6237,6239,6241,6243,6245,6247,6249,6251,6253,6255,6257,6259,6261,6263,6265,6267,6269,6271,6273,6275,6277,6279	Broodoo shield	shield					25		25								-7	3				5	10	10	15		5
+6313	Opal machete	weapon													8	-2			4					1	1			4		sword
+6315	Jade machete	weapon													11	-2			6					1	1			4		sword
+6317	Red topaz machete	weapon													16	-2			10					1	1			4		sword
+6322	Snakeskin body	body					30	30									12	-5					25	28	32	35	15
+6324	Snakeskin chaps	legs					30	30									6	-5					8	8	10	10	4
+6326	Snakeskin bandana	head					30	30									4	-5					2	4	4	2	2
+6328	Snakeskin boots	feet					30	30									3	-10					1	1	2		1
+6330	Snakeskin vambraces	hands					30	30									6	-5					2	2	2		1
+6408	Oak blackjack(o)	weapon														4			4									4		hammer
+6410	Oak blackjack(d)	weapon					10												4						4			4		hammer
+6412	Willow blackjack(o)	weapon			20											8			8									4		hammer
+6414	Willow blackjack(d)	weapon					20												8						8			4		hammer
+6416	Maple blackjack	weapon																	20									4		hammer
+6418	Maple blackjack(o)	weapon			30											24			20									4		hammer
+6420	Maple blackjack(d)	weapon					30												20						24			4		hammer
+6522	Toktz-xil-ul	weapon						60									69			49								4		thrown
+6523	Toktz-xil-ak	weapon			60									47	38	-2			49				2	3				4		dagger
+6524	Toktz-ket-xil	shield					60										-8	-12	5				40	42	38	65
+6525	Toktz-xil-ek	weapon			60									16	48				39									4		sword
+6526	Toktz-mej-tal	weapon			60				60					15	-1	55		15	55			5	10	15	5		15	6	2	staff
+6527	Tzhaar-ket-em	weapon			60									-4	-4	62			56									5		hammer
+6528,23235	Tzhaar-ket-om	weapon				60										80		-4	85									7	2	hammer
+6541	Mouse toy	#2460
+6562	Mud battlestaff	#1393
+6563	Mystic mud staff	#1401
+6568	Obsidian cape	cape																					9	9	9	9	9
+6570,24223	Fire cape	cape												1	1	1	1	1	4			2	11	11	11	11	11
+6585,12436	Amulet of fury	neck												10	10	10	10	10	8			5	15	15	15	15	15
+6587	White claws	weapon			10									10	14	-4			14			1	4	7	2			4	2	sword
+6589	White battleaxe	weapon			10									-2	20	15			24			1				-1		6		axe
+6591,6593,6595,6597	White dagger	weapon			10									10	5	-4		1	7			1					1	4		dagger
+6599	White halberd	weapon			10	5								19	25			-4	20			1	-1	2	3			7	2	halberd
+6601	White mace	weapon			10									8	-2	16			13			3						4		mace
+6603	White magic staff	weapon			10									2	-1	10		10	7			1	2	3	1		10	5		staff
+6605	White sword	weapon			10									14	10	-2			12			1		2	1			4		dagger
+6607	White longsword	weapon			10									13	18	-2			16			1		3	2			5		sword
+6609	White 2h sword	weapon			10									-4	27	21		-4	26			1				-1		7	2	axe
+6611	White scimitar	weapon			10									4	19	-2			14			1		1				4		sword
+6613	White warhammer	weapon				10				10				-4	-4	22		-4	22			1						6		hammer
+6615	White chainbody	body					10											-15				1	22	32	39	24	-3
+6617	White platebody	body					10										-15	-30				1	41	40	30	40	-6
+6619	White boots	feet					10										-1	-3				1	7	8	9
+6621	White med helm	head					10											-3				1	9	10	8	9	-1
+6623	White full helm	head					10										-3	-6				1	12	13	10	12	-1
+6625	White platelegs	legs					10										-11	-21				1	21	20	19	20	-4
+6627	White plateskirt	#6625
+6629	White gloves	hands					10															1		1	2
+6631	White sq shield	shield					10											-6				1	15	16	14	15
+6633	White kiteshield	shield					10										-3	-8				1	17	19	18	18	-1
+6666	Flippers	feet												-2	-2	-2								1	1
+6720	Slayer gloves	hands										42											4	5	3
+6724	Seercull	weapon						50									69											5	2	bow	882,884,886,888,890,892,4160,21326,33553,33559,33565,33571,33577,33583,33589,33601
+6731	Seers ring	ring																6			0.2						6
+6733	Archers ring	ring															4									4
+6735	Warrior ring	ring													4									4
+6737	Berserker ring	ring																	4						4
+6739,25378,30352	Dragon axe	weapon			60									-2	38	32			42					1				5		axe
+6746	Darklight	weapon			75									10	16	-2			13					3	2		2	5		sword
+6760	Guthix mjolnir	weapon														11			14									6	2	hammer
+6762	Saradomin mjolnir	#6760
+6764	Zamorak mjolnir	#6760
+6773,6774,6775,6776,6777,6778,6779	Rat pole	weapon													-1	7		4	3				2	3	1		4	5	2	hammer
+6809	Granite legs	legs				50	50										-18	-31					43	45	41	68	-4
+6889	Mage's book	shield							60									15			2						15
+6908	Beginner wand	weapon							45									5									5	4		staff
+6910	Apprentice wand	weapon							50									10									10	4		staff
+6912	Teacher wand	weapon							55									15									15	4		staff
+6914	Master wand	weapon							60									20			10						20	4		staff
+6916	Infinity top	body					25		50									22			1						22
+6918	Infinity hat	head					25		50									6			1						6
+6920	Infinity boots	feet					25		50									5									5
+6922	Infinity gloves	hands					25		50									5									5
+6924	Infinity bottoms	legs					25		50									17			1						17
+6959	Pink cape	#3759
+7140	Lucky cutlass	weapon			30									5	20			-5	25				6	6	6			4		sword
+7141	Harry's cutlass	weapon			20									3	14			-5	22				4	4	4			4		sword
+7142	Rapier	weapon			40									45	7	-2			44					1				4		dagger
+7158,28051	Dragon 2h sword	weapon			60									-4	92	80		-4	93							-1		7	2	axe
+7159	Insulated boots	feet										37											1	1		1
+7170	Mud pie	weapon												-100	-100	-50			-10									4		thrown
+7332,7338,7344,7350,7356	Black shield (h1)	#1195
+7334,7340,7346,7352,7358	Adamant shield (h1)	#1199
+7336,7342,7348,7354,7360	Rune shield (h1)	#1201
+7398	Enchanted robe	#4093
+7399	Enchanted top	#4091
+7400	Enchanted hat	#4089
+7409,11711	Magic secateurs	weapon												7	9	-5		1	1					1			1	5		dagger
+7433	Wooden spoon	weapon												4	5	-2			7					3	2			5		sword
+7435	Egg whisk	weapon												5	3	-4		1	4								1	4		dagger
+7437	Spork	weapon			10									11	8	-2			12					2	1			4		dagger
+7439	Spatula	weapon			10									-4	27	21		-4	26							-1		7	2	axe
+7441	Frying pan	weapon			20									-4	-4	25		-4	20									6		hammer
+7443	Skewer	weapon			30									20	29	-2			31					3	2			5		sword
+7445	Rolling pin	weapon			40									20	-2	39			36			4						5		hammer
+7447	Kitchen knife	weapon			40									25	12	-4		1	24								1	4		dagger
+7449	Meat tenderiser	weapon												-4	-4	53		-4	48									6		hammer
+7451	Cleaver	weapon			40									7	45	-2			44					1				4		sword
+7453	Hardleather gloves	hands												1	1	1	1	1	1				1	1	1	1	1
+7454	Bronze gloves	hands												2	2	2	2	1	2				2	2	2	2	1
+7455	Iron gloves	hands												3	3	3	3	2	3				3	3	3	3	2
+7456	Steel gloves	hands												4	4	4	4	2	4				4	4	4	4	2
+7457	Black gloves	hands												5	5	5	5	3	5				5	5	5	5	3
+7458	Mithril gloves	hands												6	6	6	6	3	6				6	6	6	6	3
+7459	Adamant gloves	hands					13							7	7	7	7	4	7				7	7	7	7	4
+7460	Rune gloves	hands					34							8	8	8	8	4	8				8	8	8	8	4
+7461	Dragon gloves	hands												9	9	9	9	5	9				9	9	9	9	5
+7462	Barrows gloves	hands		RECIPE_FOR_DISASTER			41							12	12	12	12	6	12				12	12	12	12	6
+7537	Crab claw	hands																	1				3	4	2
+7539	Crab helmet	head															-1	-3					5	4	3	4	-1
+7639,7640,7641,7642,7643,7644,7645,7646,7647,7648	Rod of ivandis (10)	weapon													-1	7		4	3				2	3	1		4	5		staff
+7668	Gadderhammer	weapon												-4	-4	35		-4	35									5	2	hammer
+7671,7673	Boxing gloves	weapon																						1	2			4	2	sword
+7675	Wooden sword	weapon												4	3	-2			5					2	1			4		dagger
+7806	Anger sword	weapon												2	2	2								2	1			4		dagger
+7807	Anger battleaxe	weapon												2	2	2										-1		6		axe
+7808	Anger mace	weapon												2	2	2						1						5		mace
+7809	Anger spear	weapon												2	2	2							1	1				5	2	spear
+7917	Ram skull helm	head					30										-2						19	21	16	19
+7918	Bonesack	cape																					4	4	4	4	4
+8839,24177,26463,27000	Void knight top	body			42	42	42	42	42	22	42												45	45	45	45	45
+8840,24179,26465,27001	Void knight robe	legs			42	42	42	42	42	22	42												30	30	30	30	30
+8841,24181	Void knight mace	weapon			42	42	42	42	42	22	42			22		41		8	38			6	2	2	2	2	2	5		staff
+8842,24182,26467,27002	Void knight gloves	hands			42	42	42	42	42	22	42												6	6	6	6	4
+8844,24136	Bronze defender	shield												3	2	1	-2	-3					3	2	1	-2	-3
+8845,24137	Iron defender	shield												5	4	3	-2	-3					5	4	3	-2	-3
+8846,24138	Steel defender	shield			5		5							7	6	5	-2	-3	1				7	6	5	-2	-3
+8847,24139	Black defender	shield			10		10							9	8	7	-2	-3	2				9	8	7	-2	-3
+8848,24140	Mithril defender	shield			20		20							10	9	8	-2	-3	3				10	9	8	-2	-3
+8849,24141	Adamant defender	shield			30		30							13	12	11	-2	-3	4				13	12	11	-2	-3
+8850,23230,24142,27009	Rune defender	shield			40		40							20	19	18	-2	-3	5				20	19	18	-2	-3
+8856	Defensive shield	shield															-2	-6					8	9	7	7
+8872,8874,8876,8878	Bone dagger	#7435
+8880	Dorgeshuun crossbow	weapon						28									42											5		crossbow	8882
+8882	Bone bolts	ammunition						28												49
+8921,8901,8903,8905,8907,8909,8911,8913,8915,8917,8919	Black mask	head				20	10						40				-1	-3					9	10	8	9	-1
+8923	Witchwood icon	neck										35						1				1
+8929	Crabclaw hook	hands																	1				3	5	3
+9005	Fancy boots	feet	f2p														-1	-3					1	2	3
+9006	Fighting boots	#9005
+9013	Skull sceptre	weapon	f2p												-1	7		10	3				2	3	1		4	5		staff
+9068	Moonclan helm	head															-5	3					3	3	3	-5	3
+9069	Moonclan hat	#9068
+9070	Moonclan armour	body															-10	5					5	5	5	-10	5
+9071	Moonclan skirt	legs															-7	5					5	5	5	-7	5
+9072	Moonclan gloves	hands															-5	2					2	2	2	-5	2
+9073	Moonclan boots	feet															-5	2					2	2	2	-5	2
+9074	Moonclan cape	cape															-2	2						1	1	-2	2
+9084	Lunar staff	weapon					40		65					3	2	16		13	15			3	2	3	2	1	13	5		staff
+9096	Lunar helm	head					40		65								-2	3					8	7	10		2
+9097	Lunar torso	body					40		65								-10	10					34	22	40		12
+9098	Lunar legs	legs					40		65								-7	7					20	19	23		9
+9099	Lunar gloves	hands					40		65								-1	4					2	1	1		2
+9100	Lunar boots	feet					40		65								-1	2					1	2	2		2
+9101	Lunar cape	cape					40		65															1	1	2
+9102	Lunar amulet	neck					40		65									1									1
+9104	Lunar ring	ring					40		65									2									2
+9139,9286,9293,9300	Blurite bolts	ammunition																		28
+9140,9287,9294,9301	Iron bolts	ammunition																		46
+9141,9288,9295,9302	Steel bolts	#827
+9142,9289,9296,9303	Mithril bolts	ammunition						36												82
+9143,9290,9297,9304	Adamant bolts	ammunition						46												100
+9144,9291,9298,9305	Runite bolts	ammunition						61												115
+9145,9292,9299,9306	Silver bolts	ammunition																		36
+9174	Bronze crossbow	weapon															18											6		crossbow	877,879,881,9236
+9176	Blurite crossbow	weapon						16									30											6		crossbow	877,879,881,9139,9236,9237,9335
+9177	Iron crossbow	weapon						26									42											6		crossbow	877,879,880,881,9139,9140,9145,9236,9237,9238,9335
+9179	Steel crossbow	weapon						31									54											6		crossbow	877,879,880,881,9139,9140,9141,9145,9236,9237,9238,9239,9335,9336
+9181	Mithril crossbow	weapon						36									66											6		crossbow	877,879,880,881,9139,9140,9141,9142,9145,9236,9237,9238,9239,9240,9241,9335,9336,9337,9338
+9183	Adamant crossbow	weapon						46									78											6		crossbow	877,879,880,881,9139,9140,9141,9142,9143,9145,9236,9237,9238,9239,9240,9241,9242,9243,9335,9336,9337,9338,9339,9340
+9185,26486	Rune crossbow	weapon						61									90											6		crossbow	877,879,880,881,9139,9140,9141,9142,9143,9144,9145,9236,9237,9238,9239,9240,9241,9242,9243,9244,9245,9335,9336,9337,9338,9339,9340,9341,9342,11875,21316
+9236	Opal bolts (e)	#879
+9237	Jade bolts (e)	ammunition																		30
+9238	Pearl bolts (e)	#880
+9239	Topaz bolts (e)	ammunition																		66
+9240	Sapphire bolts (e)	ammunition																		83
+9241	Emerald bolts (e)	#828
+9242	Ruby bolts (e)	ammunition						46												103
+9243	Diamond bolts (e)	ammunition						46												105
+9244	Dragonstone bolts (e)	ammunition						61												117
+9245	Onyx bolts (e)	ammunition						61												120
+9335	Jade bolts	#9237
+9336	Topaz bolts	#9239
+9337	Sapphire bolts	#9240
+9338	Emerald bolts	ammunition						36												85
+9339	Ruby bolts	#9242
+9340	Diamond bolts	ammunition																		105
+9341	Dragonstone bolts	ammunition							68											117
+9342	Onyx bolts	#9245
+9629	Tyras helm	head															-2	-6					9	10	7	9	-1
+9634	Vyrewatch top	#636
+9636	Vyrewatch legs	#646
+9638	Vyrewatch shoes	feet																						2	2
+9640	Citizen top	#636
+9642	Citizen trousers	#646
+9644	Citizen shoes	#9638
+9672	Proselyte sallet	head					30			20							-3	-6				4	19	21	16	19	-1
+9674	Proselyte hauberk	body					30			20							-15	-30				8	65	63	55	63	-6
+9676	Proselyte cuisse	legs					30			20							-11	-21				6	33	31	29	31	-4
+9678	Proselyte tasset	#9676
+9703	Training sword	#1277
+9704	Training shield	#1171
+9705	Training bow	weapon	f2p														8											4	2	bow	9706
+9706	Training arrows	#882
+9729	Elemental helmet	head																									4
+9731	Mind shield	shield																									9
+9733	Mind helmet	head																									6
+9747	Attack cape	cape			99																		9	9	9	9	9
+9748	Attack cape(t)	cape			99																	4	9	9	9	9	9
+9750	Strength cape	cape				99																	9	9	9	9	9
+9751	Strength cape(t)	cape				99																4	9	9	9	9	9
+9753	Defence cape	cape					99																9	9	9	9	9
+9754	Defence cape(t)	cape					99															4	9	9	9	9	9
+9756	Ranging cape	cape						99															9	9	9	9	9
+9757	Ranging cape(t)	cape						99														4	9	9	9	9	9
+9759	Prayer cape	cape								99													9	9	9	9	9
+9760	Prayer cape(t)	cape								99												4	9	9	9	9	9
+9762	Magic cape	cape							99														9	9	9	9	9
+9763	Magic cape(t)	cape							99													4	9	9	9	9	9
+9765	Runecraft cape	#6568
+9766	Runecraft cape(t)	cape																				4	9	9	9	9	9
+9768	Hitpoints cape	cape									99												9	9	9	9	9
+9769	Hitpoints cape(t)	cape									99											4	9	9	9	9	9
+9771,13340	Agility cape	#6568
+9772,13341	Agility cape(t)	#9766
+9774	Herblore cape	#6568
+9775	Herblore cape(t)	#9766
+9777	Thieving cape	#6568
+9778	Thieving cape(t)	#9766
+9780	Crafting cape	#6568
+9781	Crafting cape(t)	#9766
+9783	Fletching cape	#6568
+9784	Fletching cape(t)	#9766
+9786	Slayer cape	cape										99											9	9	9	9	9
+9787	Slayer cape(t)	cape										99										4	9	9	9	9	9
+9789	Construct. cape	#6568
+9790	Construct. cape(t)	#9766
+9792	Mining cape	#6568
+9793	Mining cape(t)	#9766
+9795	Smithing cape	#6568
+9796	Smithing cape(t)	#9766
+9798	Fishing cape	#6568
+9799	Fishing cape(t)	#9766
+9801	Cooking cape	#6568
+9802	Cooking cape(t)	#9766
+9804	Firemaking cape	#6568
+9805	Firemaking cape(t)	#9766
+9807	Woodcutting cape	#6568
+9808	Woodcut. cape(t)	#9766
+9810	Farming cape	#6568
+9811	Farming cape(t)	#9766
+9813	Quest point cape	#6568
+9948	Hunter cape	#6568
+9949	Hunter cape(t)	#9766
+10035	Kyatt legs	legs															-7						11	10	10	10
+10037	Kyatt top	body																					10	15	19	12
+10039	Kyatt hat	head															-1						4	5	3	4
+10041	Larupia legs	#10035
+10043	Larupia top	#10037
+10045	Larupia hat	#10039
+10047	Graahk legs	#10035
+10049	Graahk top	#10037
+10051	Graahk headdress	#10039
+10073	Spotted cape	#3759
+10074	Spottier cape	#3759
+10075	Gloves of silence	#3799
+10077	Spiky vambraces	hands															4		2				2	2	1
+10079	Green spiky vambraces	hands						40									8	-10	2				3	2	4		2
+10081	Blue spiky vambraces	hands						50									9	-10	2				4	3	5		4
+10083	Red spiky vambraces	hands						60									10	-10	2				5	4	6		6
+10085	Black spiky vambraces	hands						70									11	-10	2				6	5	7		8
+10129	Barb-tail harpoon	weapon												9	4	-4			6									4		dagger
+10142	Guam tar	#78
+10143	Marrentill tar	#2536
+10144	Tarromin tar	#2538
+10145	Harralander tar	#892
+10156	Hunters' crossbow	weapon						50									55											4		crossbow	10158,10159
+10158	Kebbit bolts	#9139
+10159	Long kebbit bolts	ammunition																		38
+10280	Willow comp bow	weapon	f2p					20									22											5	2	bow	882,884,886,888,33553,33559,33565,33571
+10282	Yew comp bow	weapon						40									49											5	2	bow	882,884,886,888,890,892,4160,33553,33559,33565,33571,33577,33583,33601
+10284	Magic comp bow	weapon						50									71											5	2	bow	882,884,886,888,890,892,4160,21326,33553,33559,33565,33571,33577,33583,33589,33601
+10286,10288,10290,10292,10294	Rune helm (h1)	#1163
+10296,10298,10300,10302,10304	Adamant helm (h1)	#1161
+10306,10308,10310,10312,10314	Black helm (h1)	#1165
+10330	3rd age range top	body					45	65									30	-15					55	47	60	55	60
+10332	3rd age range legs	legs					45	65									17	-10					31	25	33	31	30
+10334	3rd age range coif	head					45	65									9	-2					4	7	10	8	5
+10336	3rd age vambraces	hands					45	65									11	-10					6	5	7		9
+10338	3rd age robe top	body					30		65									24			1						24
+10340	3rd age robe	legs					30		65									19			1						19
+10342	3rd age mage hat	head					30		65									8			1						8
+10344	3rd age amulet	neck					30		65									15									10
+10346	3rd age platelegs	legs					65										-2	-25					78	76	83	75	-5
+10348	3rd age platebody	body					65											-20					96	108	113	97	-4
+10350	3rd age full helmet	head					65										-2	-5					47	49	43	48	-3
+10352	3rd age kiteshield	shield					65										-4	-10					63	65	61	63	-3
+10354	Amulet of glory (t4)	#1704
+10356	Amulet of glory (t3)	#1704
+10358	Amulet of glory (t2)	#1704
+10360	Amulet of glory (t1)	#1704
+10364	Strength amulet (t)	#1725
+10368	Zamorak bracers	hands						70									11	-10				1	6	5	7		8
+10370	Zamorak d'hide body	body					40	70									30	-15				1	55	47	60	55	50
+10372	Zamorak chaps	legs						70									17	-10				1	31	25	33	31	28
+10374	Zamorak coif	head					40	70									7	-1				1	4	7	10	8	4
+10376	Guthix bracers	#10368
+10378	Guthix d'hide body	#10370
+10380	Guthix chaps	#10372
+10382	Guthix coif	#10374
+10384	Saradomin bracers	#10368
+10386	Saradomin d'hide body	#10370
+10388	Saradomin chaps	#10372
+10390	Saradomin coif	#10374
+10440	Saradomin crozier	weapon								60				7	-1	25		10	32			6	2	3	1		10	5		staff
+10442	Guthix crozier	#10440
+10444	Zamorak crozier	#10440
+10446	Saradomin cloak	cape								40								1				3	3	3	3	3	3
+10448	Guthix cloak	#10446
+10450	Zamorak cloak	#10446
+10452	Saradomin mitre	head							40	40								4				5					4
+10454	Guthix mitre	#10452
+10456	Zamorak mitre	#10452
+10458	Saradomin robe top	body								20								4				6					4
+10460	Zamorak robe top	#10458
+10462	Guthix robe top	#10458
+10464	Saradomin robe legs	legs								20								4				5					4
+10466	Guthix robe legs	#10464
+10468	Zamorak robe legs	#10464
+10470	Saradomin stole	neck								60								2				10					2
+10472	Guthix stole	#10470
+10474	Zamorak stole	#10470
+10487	Undead chicken	#2460
+10491	Blessed axe	weapon												-2	12	10			13			2		1				5		axe
+10498	Ava's attractor	cape		ANIMAL_MAGNETISM													2										2
+10499	Ava's accumulator	cape		ANIMAL_MAGNETISM				50									4							1			4
+10547,24172	Healer hat	head					45							-5	-5	-5	-5	6					6	8	10		7
+10548,24173	Fighter hat	head					45							5	5	5	-7	-7					27	29	26	28	-3
+10549,24533	Runner hat	head					45																30	32	27	30	1
+10550,24174	Ranger hat	head					45							-5	-5	-5	6	-5					7	10	11	8	5
+10551,24175,28067,28069	Fighter torso	body					40											-40	4				62	85	62	67	-10
+10552	Runner boots	feet					40										1	1					8	8	8
+10554	Penance gloves	hands					40																	3	4	2
+10555,24176	Penance skirt	legs					40	60									15	-10					26	21	28	26	19
+10564	Granite body	body				50	50										-5	-22					87	84	79	97	-6
+10581,10582,10583,10584	Keris	weapon			50									40	20	-10		2	30			2					2	4		dagger
+10588	Salve amulet (e)	#4081
+10589	Granite helm	head				50	50										-7	-9					31	33	29	39	-1
+10822	Yak-hide armour	body					20											-5					25	20	15	25	-2
+10824	Yak-hide armour	legs					20										10	-5					25	20	15	10	-2
+10826	Neitiznot shield	shield					25										-10	-10					17	17	31	33	-4
+10828,28070	Helm of neitiznot	head		THE_FREMENNIK_ISLES			55												3			3	31	29	34	30	3
+10858	Shadow sword	weapon												-4	27	21		4	26							-1	4	6	2	axe
+10887,10888	Barrelchest anchor	weapon			60	40								-2	10	92			100									6	2	mace
+10954	Frog-leather body	body					25	25									10	-5					23	26	30	32	15
+10956	Frog-leather chaps	legs					25	25									2	-5					7	7	9	9	4
+10958	Frog-leather boots	feet					25	25									2	-8					1	1	1	1
+11014	Beacon ring	ring																2									1
+11037	Brine sabre	weapon			40									7	47	-2			46									4		sword
+11061	Ancient mace	weapon			15					25				10	-2	16			14			3						5		mace
+11126,11118,11120,11122,11124,11972,11974	Combat bracelet	hands												7	7	7	7	3	6				5	5	5	5	3
+11128,23240	Berserker necklace	neck												-10	-10	-10			7			3	-20	-20	-20	-20	-20
+11133	Regen bracelet	hands												8	8	8	7	3	7				6	6	6	6	3
+11136	Karamja gloves 1	#7453
+11138	Karamja gloves 2	#7453
+11140	Karamja gloves 3	#7453
+11200	Dwarven helmet	head					50									6	-2	-2					27	28	31	24	5
+11212,11227,11228,11229	Dragon arrow	#4803
+11217	Dragon fire arrow	#4803
+11222	Dragon fire arrow (lit)	#4803
+11230,11231,11233,11234	Dragon dart	ammunition						60												35
+11235,12765,12766,12767,12768,29611	Dark bow	weapon						60									95											9	2	bow	882,884,886,888,890,892,4160,11212,21326,33553,33559,33565,33571,33577,33583,33589,33595,33601
+11283	Dragonfire shield	shield		DRAGON_SLAYER_I			75										-5	-10	7				70	75	72	72	10
+11335,12417	Dragon full helm	head					60										-3	-6					45	48	41	46	-1
+11367,11379,11381,11382,11384	Bronze hasta	weapon												5	5	5			6				-1	-1	-1	-1		4		spear
+11369,11386,11388,11389,11391	Iron hasta	weapon												8	8	8			10				-2	-2	-2	-2		4		spear
+11371,11393,11395,11396,11398	Steel hasta	weapon			5									12	12	12			12				-3	-3	-3	-3		4		spear
+11373,11400,11402,11403,11405	Mithril hasta	weapon			20									17	17	17			18				-5	-5	-4	-5		4		spear
+11375,11407,11409,11410,11412	Adamant hasta	weapon			30									24	24	24			28				-6	-7	-5	-6		4		spear
+11377,11414,11416,11417,11419	Rune hasta	weapon			40									36	36	36			42				-10	-10	-9	-10		4		spear
+11663,24183,26473,27005	Void mage helm	head			42	42	42	42	42	22	42												6	6	6	6	6
+11664,24184,26475,27006	Void ranger helm	#11663
+11665,24185,26477,27007	Void melee helm	#11663
+11666,11667,11668,11669,11670,11671,11672,11673	Void seal(8)	neck																					1	1	1	1	1
+11705,11706	Beach boxing gloves	weapon	f2p													1								1	1			4	2	sword
+11707	Cursed goblin hammer	weapon	f2p											-100	-100	-100			-100									4		hammer
+11709	Cursed goblin staff	weapon	f2p																									4		staff
+11770,25258,26767	Seers ring (i)	ring																12			0.5						12
+11771,25260,26768	Archers ring (i)	ring															8									8
+11772,25262,26769	Warrior ring (i)	ring													8									8
+11773,25264,26770	Berserker ring (i)	ring																	8						8
+11784,11774,11775,11776,11777,11778,11779,11780,11781,11782,11783,25266,25267,25268,25269,25270,25271,25272,25273,25274,25275,25276,26771,26772,26773,26774,26775,26776,26777,26778,26779,26780,26781	Black mask (i)	head				20	10						40										9	10	8	9	-1
+11785	Armadyl crossbow	weapon						70									100					1						6		crossbow	877,879,880,881,9139,9140,9141,9142,9143,9144,9145,9236,9237,9238,9239,9240,9241,9242,9243,9244,9245,9335,9336,9337,9338,9339,9340,9341,9342,11875,21316,21905,21932,21934,21936,21938,21940,21942,21944,21946,21948,21950,21955,21957,21959,21961,21963,21965,21967,21969,21971,21973
+11787,12795	Steam battlestaff	#1393
+11789	Mystic steam staff	#1401
+11791	Staff of the dead	weapon			75				75					55	70			17	72		15			3	3		17	4		battlestaff
+11802,20368,29605	Armadyl godsword	weapon			75										132	80			132			8						6	2	axe
+11804,20370	Bandos godsword	#11802
+11806,20372	Saradomin godsword	#11802
+11808,20374	Zamorak godsword	#11802
+11824	Zamorakian spear	weapon			70									85	65	65			75			2	13	13	12	13		4	2	spear
+11826	Armadyl helmet	head					70	70						-5	-5	-5	10	-5				1	6	8	10	8	10
+11828	Armadyl chestplate	body					70	70						-7	-7	-7	33	-15				1	56	48	61	57	70
+11830	Armadyl chainskirt	legs					70	70						-6	-6	-6	20	-10				1	32	26	34	33	40
+11832	Bandos chestplate	body					65										-10	-15	4			1	98	93	105	133	-6
+11834	Bandos tassets	legs					65										-7	-21	2			1	71	63	66	93	-4
+11836	Bandos boots	feet					65										-3	-5				1	17	18	19	15
+11838	Saradomin sword	weapon			70										82	60			82			2						4	2	axe
+11840,22234,28055	Dragon boots	feet					60										-1	-3	4				16	17	18
+11864,19639,19643,19647,21264,21888,23073,24370,25898,25904,25910,29816,33066,33338,33340	Slayer helmet	head					10										-2	-6					30	32	27	30	-1
+11865,19641,19645,19649,21266,21890,23075,24444,25177,25179,25181,25183,25185,25187,25189,25191,25900,25902,25906,25908,25912,25914,26674,26675,26676,26677,26678,26679,26680,26681,26682,26683,26684,29818,29820,29822,33068,33070,33072,33439,33441,33443,33445,33447,33449	Slayer helmet (i)	head					10										3	3					30	32	27	30	10
+11875	Broad bolts	ammunition						61				55								100
+11889	Zamorakian hasta	weapon			70									85	65	65			75			2	13	13	12	13		4		spear
+11896,11899,24163,24166	Decorative armour (magic top)	body							20														20	20	20	20	20
+11897,11900,24164,24167	Decorative armour (magic legs)	legs							20														15	15	15	15	15
+11898,24165	Decorative armour	head							20														4	4	4	4	4
+11901,24168	Decorative armour	cape						30															4	4	4	4	4
+11902	Leaf-bladed sword	weapon			50							55		67	62				50									4		dagger
+11905,33323	Trident of the seas (full)	weapon							75									15					2	3	1		15	4		powered
+11907,33322	Trident of the seas	#11905
+11920,12797,23677,25376,30351	Dragon pickaxe	weapon			60									38	-2	32			42					1				5		pickaxe
+11924,12806	Malediction ward	shield					60							-8	-8	-8	-12	12			2		50	52	48		15
+11926,12807	Odium ward	shield					60							-12	-12	-12	12	-8		4						52	24
+11964	Amulet of glory (t6)	#1704
+11966	Amulet of glory (t5)	#1704
+11998	Smoke battlestaff	#1393
+12000	Mystic smoke staff	#1401
+12002,19720	Occult necklace	neck							70									12			5	2
+12006,26484	Abyssal tentacle	weapon			75										90				86									4		whip
+12017,25250,26763	Salve amulet(i)	#4081
+12018,25278,26782	Salve amulet(ei)	#4081
+12193	Ancient robe top	#10458
+12195	Ancient robe legs	#10464
+12197	Ancient cloak	#10446
+12199	Ancient crozier	#10440
+12201	Ancient stole	#10470
+12203	Ancient mitre	#10452
+12213,12223	Bronze kiteshield (g)	shield	f2p														-2	-8					5	7	6	6	-1
+12233,12243	Iron kiteshield (t)	shield	f2p														-2	-8					8	10	9	9	-1
+12253	Armadyl robe top	#10458
+12255	Armadyl robe legs	#10464
+12257	Armadyl stole	#10470
+12259	Armadyl mitre	#10452
+12261	Armadyl cloak	#10446
+12263	Armadyl crozier	#10440
+12265	Bandos robe top	#10458
+12267	Bandos robe legs	#10464
+12269	Bandos stole	#10470
+12271	Bandos mitre	#10452
+12273	Bandos cloak	#10446
+12275	Bandos crozier	#10440
+12281,12291	Mithril kiteshield (g)	shield	f2p				20										-2	-8					18	22	20	20	-1
+12297	Black pickaxe	weapon	f2p		10									10	-2	8			11					1				5		pickaxe
+12357	Katana	weapon			40									7	45				40				3	7	7	-3		4	2	sword
+12373	Dragon cane	weapon			60									40	-2	60			55			5						5		hammer
+12375	Black cane	weapon			10									8	-2	16			13			2						5		mace
+12377	Adamant cane	weapon			30									13	-2	25			23			3						5		mace
+12379	Rune cane	weapon			40									20	-2	39			36			4						5		mace
+12389	Gilded scimitar	#1333
+12391	Gilded boots	#4131
+12419	Light infinity hat	head																6			1						6
+12420	Light infinity top	body																22			1						22
+12421	Light infinity bottoms	legs																17			1						17
+12422	3rd age wand	weapon							65									20									20	4		staff
+12424	3rd age bow	weapon						65									80											4	2	bow	882,884,886,888,890,892,4160,11212,21326,33553,33559,33565,33571,33577,33583,33589,33595,33601
+12426	3rd age longsword	weapon			65										72	60			75					3	2			5		axe
+12437	3rd age cloak	cape								65												5	9	9	9	9	9
+12449,12451	Black wizard robe (g)	#577
+12453,12455	Black wizard hat (g)	#579
+12457	Dark infinity hat	#12419
+12458	Dark infinity top	#12420
+12459	Dark infinity bottoms	#12421
+12460	Ancient platebody	#2653
+12462	Ancient platelegs	#2655
+12464	Ancient plateskirt	#2655
+12466	Ancient full helm	#2657
+12468	Ancient kiteshield	#2659
+12470	Armadyl platebody	#2653
+12472	Armadyl platelegs	#2655
+12474	Armadyl plateskirt	#2655
+12476	Armadyl full helm	#2657
+12478	Armadyl kiteshield	#2659
+12480	Bandos platebody	#2653
+12482	Bandos platelegs	#2655
+12484	Bandos plateskirt	#2655
+12486	Bandos full helm	#2657
+12488	Bandos kiteshield	#2659
+12490	Ancient bracers	#10368
+12492	Ancient d'hide body	#10370
+12494	Ancient chaps	#10372
+12496	Ancient coif	#10374
+12498	Bandos bracers	#10368
+12500	Bandos d'hide body	#10370
+12502	Bandos chaps	#10372
+12504	Bandos coif	#10374
+12506	Armadyl bracers	#10368
+12508	Armadyl d'hide body	#10370
+12510	Armadyl chaps	#10372
+12512	Armadyl coif	#10374
+12596	Rangers' tunic	body						40									15	-15					6	9	12	6	6
+12598	Holy sandals	feet								31												3
+12601	Ring of the gods	ring																				4	1	1	1	1	1
+12603	Tyrannical ring	ring														4									4
+12605	Treasonous ring	ring												4									4
+12608,26494	Book of war	shield		HORROR_FROM_THE_DEEP															2			5
+12610,26492	Book of law	shield		HORROR_FROM_THE_DEEP													10					5
+12612,26490	Book of darkness	shield		HORROR_FROM_THE_DEEP														10				5
+12637,24169	Saradomin halo	head																				3	11	12	10	-1	11
+12638,24170	Zamorak halo	#12637
+12639,24171	Guthix halo	#12637
+12691,25254,26765	Tyrannical ring (i)	ring														8									8
+12692,25256,26766	Treasonous ring (i)	ring												8									8
+12788	Magic shortbow (i)	weapon						50									75											4	2	bow	882,884,886,888,890,892,4160,21326,33553,33559,33565,33571,33577,33583,33589,33601
+12796	Mystic steam staff (or)	weapon			40				40					7	-1	40		14	50				2	3	1		14	5		staff
+12808	Sara's blessed sword (full)	weapon			75										100	60			88			2						4	2	axe
+12809	Saradomin's blessed sword	#12808
+12810	Ironman helm	#1153
+12811	Ironman platebody	#1115
+12812	Ironman platelegs	#1067
+12813	Ultimate ironman helm	#1153
+12814	Ultimate ironman platebody	#1115
+12815	Ultimate ironman platelegs	#1067
+12817	Elysian spirit shield	shield					75			75												3	63	65	75	57	2
+12821	Spectral spirit shield	shield					75		65	70												3	53	55	73	52	30
+12825	Arcane spirit shield	shield					75		65	70								20			3	3	53	55	73	52	2
+12829	Spirit shield	shield					45			55												1	39	41	50	45	1
+12831	Blessed spirit shield	shield					70			60												3	53	55	73	52	2
+12851	Amulet of the damned (full)	#1704
+12853	Amulet of the damned	#1704
+12899,33314	Trident of the swamp	weapon							78									25					2	3	1		15	4		powered
+12904	Toxic staff of the dead	weapon			75				75					55	70			25	72		15			3	3		17	4		battlestaff
+12926,28688	Toxic blowpipe	weapon						75									30			20								3	2	thrown	806,807,808,809,810,811,3093,11230,25849
+12931	Serpentine helm	head					75										-5	-5	5				52	55	58	50
+12954,19722,24143,27008	Dragon defender	shield					60							25	24	23	-2	-3	6				25	24	23	-2	-3
+13068	Quest point cape (t)	#9766
+13072,24178,26469,27003	Elite void top	body			42	42	50	42	42	22	42											3	45	45	45	45	45
+13073,24180,26471,27004	Elite void robe	legs			42	42	50	42	42	22	42											3	30	30	30	30	30
+13103	Karamja gloves 4	#7453
+13104	Varrock armour 1	body															-10	-30					32	31	24	31	-6
+13105	Varrock armour 2	body															-10	-30					41	40	30	40	-6
+13106	Varrock armour 3	body															-10	-30					46	44	38	44	-6
+13107	Varrock armour 4	body															-10	-30					65	63	55	63	-6
+13108	Wilderness sword 1	weapon												6	4	-2			7					2	1			4		dagger
+13109	Wilderness sword 2	weapon												11	8	-2			12					2	1			4		dagger
+13110	Wilderness sword 3	weapon												16	11	-2			17					2	1			4		dagger
+13111	Wilderness sword 4	weapon												23	18	-2			24					2	1			4		dagger
+13112	Morytania legs 1	legs															-7	-21					11	10	10	10	-4
+13113	Morytania legs 2	legs															-7	-21					17	16	15	16	-4
+13114	Morytania legs 3	legs															-7	-21					24	22	20	22	-4
+13115	Morytania legs 4	legs															-7	-21					33	31	29	31	-4
+13117	Falador shield 1	shield															-2	-8				1	8	10	9	9	-1
+13118	Falador shield 2	shield															-2	-8				3	13	15	14	14	-1
+13119	Falador shield 3	shield															-2	-8				4	18	22	20	20	-1
+13120	Falador shield 4	shield															-2	-8				5	27	31	29	29	-1
+13121	Ardougne cloak 1	cape												2				2				2	2				2
+13122	Ardougne cloak 2	cape												4				4				4	4				4
+13123	Ardougne cloak 3	cape												5				5				5	5				5
+13124	Ardougne cloak 4	cape												6				6				6	6				6
+13125	Explorer's ring 1	ring																				1
+13126	Explorer's ring 2	#13125
+13127	Explorer's ring 3	#13125
+13128	Explorer's ring 4	#13125
+13129	Fremennik sea boots 1	#4121
+13130	Fremennik sea boots 2	feet															-1	-3					5	6	7
+13131	Fremennik sea boots 3	feet															-1	-3					7	8	9
+13132	Fremennik sea boots 4	feet															1	1	1				10	11	12
+13137	Kandarin headgear 1	#5014
+13138	Kandarin headgear 2	#3327
+13139	Kandarin headgear 3	head															-1	-3					9	10	8	9	-1
+13140	Kandarin headgear 4	head															-1	-3					10	11	9	10	-1
+13141	Western banner 1	weapon												12	12	12			12				1	1				5		hammer
+13142	Western banner 2	weapon												15	15	15			16				1	1				5		hammer
+13143	Western banner 3	weapon												17	17	17			18				1	1				5		hammer
+13144	Western banner 4	weapon												24	24	24			28				1	1				5		hammer
+13197	Tanzanite helm	#12931
+13199	Magma helm	#12931
+13202,25252,26764	Ring of the gods (i)	ring																				8	1	1	1	1	1
+13221	Music cape	#6568
+13222	Music cape(t)	#9766
+13235	Eternal boots	feet					75		75									8			1		5	5	5	5	8
+13237	Pegasian boots	feet					75	75									12	-12		1			5	5	5	5	5
+13239	Primordial boots	feet				75	75							2	2	2	-1	-4	5				22	22	22
+13241,13242,25066,25371,30347,30348	Infernal axe	weapon												-2	38	32			42					1				5		axe
+13243,13244,25063,25369,30345,30346	Infernal pickaxe	#11920
+13263	Abyssal bludgeon	weapon			70	70										102			85									4	2	bludgeon
+13265,13267,13269,13271	Abyssal dagger	weapon			70									75	40	-4		1	75								1	4		dagger
+13329,24134	Fire max cape	cape			99	99	99	99	99	99	99	99		1	1	1	1	1	4			2	11	11	11	11	11
+13331	Saradomin max cape	cape			99	99	99	99	99	99	99	99						10					1	1	2		10
+13333	Zamorak max cape	#13331
+13335	Guthix max cape	#13331
+13337	Accumulator max cape	cape			99	99	99	99	99	99	99	99					4							1			4
+13342	Max cape	cape			99	99	99	99	99	99	99	99										4	9	9	9	9	9
+13358	Shayzien boots (1)	feet					20										-1	-2					1	2	3
+13359	Shayzien helm (1)	head					20										-2	-5					3	5	4	5	-1
+13360	Shayzien greaves (1)	legs					20										-2	-10					10	9	8	10	-2
+13361	Shayzien platebody (1)	body					20											-5					16	20	22	16	-2
+13362	Shayzien gloves (2)	hands					20									1		-1	1						1		-1
+13363	Shayzien boots (2)	feet					20										-1	-2					2	3	4
+13364	Shayzien helm (2)	head					20										-2	-5					5	8	6	7	-1
+13365	Shayzien greaves (2)	legs					20										-3	-14					14	13	12	14	-3
+13366	Shayzien platebody (2)	body					20											-7					20	25	30	20	-3
+13367	Shayzien gloves (3)	hands					20									2		-1	2						1		-1
+13368	Shayzien boots (3)	feet					20										-1	-2					4	5	6
+13369	Shayzien helm (3)	head					20										-2	-6					7	10	8	9	-2
+13370	Shayzien greaves (3)	legs					20										-4	-17					17	16	15	17	-3
+13371	Shayzien platebody (3)	body					20											-8					25	32	35	22	-3
+13372	Shayzien gloves (4)	hands					20									2		-1	2					1	2	1	-1
+13373	Shayzien boots (4)	feet					20										-1	-2					5	6	7
+13374	Shayzien helm (4)	head					20										-2	-6					8	12	10	11	-2
+13375	Shayzien greaves (4)	legs					20										-5	-20					20	19	18	20	-4
+13376	Shayzien platebody (4)	body					20											-9					28	35	37	25	-4
+13377	Shayzien gloves (5)	hands					20									2	6	-1	3					2	3	2	-1
+13378	Shayzien boots (5)	feet					20										4	-2					5	7	8
+13379	Shayzien helm (5)	head					20										4	-6					10	14	12	13	-2
+13380	Shayzien greaves (5)	legs					20										6	-20					23	22	21	23	-4
+13381	Shayzien body (5)	body					20										10	-10					20	24	28	27	-4
+13385	Xerician hat	head					10		20									3									3
+13387	Xerician top	body					10		20									6									10
+13389	Xerician robe	legs					10		20									4									7
+13392	Xeric's talisman (inert)	neck																2
+13393	Xeric's talisman	neck																3									1
+13576,28035	Dragon warhammer	weapon				60								-4	-4	95		-4	85									6		hammer
+13652,28039	Dragon claws	weapon			60									41	57	-4			56				13	26	7			4	2	sword
+13679	Cabbage cape	#1007
+19476,13069	Achievement diary cape	#9766
+19478	Light ballista	weapon						65									110											7	2	crossbow	825,826,827,828,829,830,19484,21318,33801
+19481,26712	Heavy ballista	weapon					33	75									125			15								7	2	crossbow	825,826,827,828,829,830,19484,21318,33801
+19484,19486,19488,19490	Dragon javelin	ammunition																		150
+19544,23444	Tormented bracelet	hands									75							10			5	2
+19547,22249	Necklace of anguish	neck									75						15			5		2
+19550	Ring of suffering	ring									75											2	10	10	10	10	10
+19553,20366	Amulet of torture	neck									75			15	15	15			10			2
+19675	Arclight	weapon			75									10	38				8					3	2		2	4		sword
+19687	Helm of raedwald	head															-2	-6					6	7	5	6	-1
+19689	Clue hunter garb	body															2	-2					8	9	10	9	4
+19691	Clue hunter gloves	#3799
+19693	Clue hunter trousers	legs															4						2	2	1
+19695	Clue hunter boots	#626
+19697	Clue hunter cloak	#3759
+19707	Amulet of eternal glory	#1704
+19710,25246,26761	Ring of suffering (i)	ring									75											4	20	20	20	20	20
+19912	Zombie head	weapon												-4	-4	10		-4	8									6		hammer
+19918	Nunchaku	weapon												-4	-4	11		-4	14									5	2	hammer
+19921	Ancient d'hide boots	feet					40	70									7	-10				1	4	4	4	4	4
+19924	Bandos d'hide boots	#19921
+19927	Guthix d'hide boots	#19921
+19930	Armadyl d'hide boots	#19921
+19933	Saradomin d'hide boots	#19921
+19936	Zamorak d'hide boots	#19921
+19941	Heavy casket	weapon												-4	-4	11		-4	9									6	2	hammer
+19988	Blacksmith's helm	#19687
+19994	Ranger gloves	hands						40									11	-10					1	2	1		2
+19997	Holy wraps	hands								31												3
+20011	3rd age axe	weapon			65									-2	38	32			42					1				5		axe
+20014	3rd age pickaxe	weapon			65									38	-2	32			42					1				5		pickaxe
+20035	Samurai kasa	head					35																16	17	15	16	4
+20038	Samurai shirt	body					35																69	67	59	67	10
+20041	Samurai gloves	hands					35							2	2	2	2	2					3	3	3	3	3
+20044	Samurai greaves	legs					35																42	40	38	40	3
+20047	Samurai boots	feet					35																11	12	13		1
+20050	Obsidian cape (r)	#6568
+20128	Hood of darkness	#4089
+20131	Robe top of darkness	#4091
+20134	Gloves of darkness	#4095
+20137	Robe bottom of darkness	#4093
+20140	Boots of darkness	#4097
+20146	Gilded med helm	#1147
+20149	Gilded chainbody	#1113
+20152	Gilded sq shield	#1185
+20155	Gilded 2h sword	#1319
+20158	Gilded spear	#1247
+20161	Gilded hasta	#11377
+20164	Large spade	weapon												-100	-100	-50			-10									4	2	hammer
+20181,20196	Steel kiteshield (g)	shield	f2p				5										-2	-8					13	15	14	14	-1
+20211	Team cape zero	#1007
+20214	Team cape x	#1007
+20217	Team cape i	#1007
+20220	Holy blessing	ammunition																				1
+20223	Unholy blessing	#20220
+20226	Peaceful blessing	#20220
+20229	Honourable blessing	#20220
+20232	War blessing	#20220
+20235	Ancient blessing	#20220
+20243	Crier bell	#2460
+20249	Clueless scroll	#20164
+20251	Arceuus banner	#13141
+20254	Hosidius banner	#13141
+20257	Lovakengj banner	#13141
+20260	Piscarilius banner	#13141
+20263	Shayzien banner	#13141
+20272	Cabbage round shield	shield					30										-2	-6					24	26	22	24
+20517,27115	Elder chaos top	body							40									10			1						8
+20520,27117	Elder chaos robe	legs							40									6			1						6
+20590	Stale baguette	#4565
+20595,27119	Elder chaos hood	head							40									5			1						4
+20655	Ring of suffering (r)	#19550
+20657,25248,26762	Ring of suffering (ri)	#19710
+20714	Tome of fire	shield							50									8									8
+20727	Leaf-bladed battleaxe	weapon			65							55		-2	72	72			92							-1		5		axe
+20730	Mist battlestaff	#1393
+20733	Mystic mist staff	#1401
+20736	Dust battlestaff	#1393
+20739	Mystic dust staff	#1401
+20756	Hill giant club	weapon	f2p		40									-4	50	65		-4	70							-1		7	2	hammer
+20760	Ardougne max cape	cape			99	99	99	99	99	99	99	99		6				6				6	6				6
+20779	Hunting knife	#11707
+20792	Hardcore ironman helm	#1153
+20794	Hardcore ironman platebody	#1115
+20796	Hardcore ironman platelegs	#1067
+20836	Giant present	weapon	f2p											-100	-100	-50			-10									4	2	hammer
+20849	Dragon thrownaxe	weapon						61									36			47								5		thrown
+20997	Twisted bow	weapon						85									70			20								6	2	bow	882,884,886,888,890,892,4160,11212,21326,33553,33559,33565,33571,33577,33583,33589,33595,33601
+21000	Twisted buckler	shield					75	75						-7	-8	-7	18	-10		10			22	24	22	58	26
+21003,27100	Elder maul	weapon			75	75										135			147									6	2	hammer
+21006	Kodai wand	weapon							80									28			15			3	3		20	4		staff
+21009,28029	Dragon sword	weapon			60									65	55	-2			63					2	1			4		dagger
+21012,25916	Dragon hunter crossbow	weapon						70									95											6		crossbow	877,879,880,881,9139,9140,9141,9142,9143,9144,9145,9236,9237,9238,9239,9240,9241,9242,9243,9244,9245,9335,9336,9337,9338,9339,9340,9341,9342,11875,21316,21905,21932,21934,21936,21938,21940,21942,21944,21946,21948,21950,21955,21957,21959,21961,21963,21965,21967,21969,21971,21973
+21015,28682	Dinh's bulwark	weapon			75		75									124			38				106	109	109	148	-10	5	2	bulwark
+21018,24664	Ancestral hat	head					65		75								-2	8			3		12	11	13		5
+21021,24666	Ancestral robe top	body					65		75								-8	35			3		42	31	51		28
+21024,24668	Ancestral robe bottom	legs					65		75								-7	26			3		27	24	30		20
+21028,25373,30349	Dragon harpoon	weapon			60									38	32				42					1				5		dagger
+21031,21033,25059,25367,30342,30343	Infernal harpoon	weapon												38	32				42					1				5		dagger
+21209	Birthday balloons	#4565
+21255	Slayer's staff (e)	weapon							75			55		7	-1	25		12	35				2	3	1		10	4		staff
+21276	Skull sceptre (i)	#9013
+21285,24133	Infernal max cape	cape			99	99	99	99	99	99	99	99		4	4	4	1	1	8			2	12	12	12	12	12
+21295,24224	Infernal cape	cape												4	4	4	1	1	8			2	12	12	12	12	12
+21298	Obsidian helmet	head					60												3				25	23	26	24
+21301	Obsidian platebody	body					60												3				55	78	56	60	-15
+21304	Obsidian platelegs	legs					60												1				46	43	41	40	-10
+21316	Amethyst broad bolts	ammunition						65												115
+21318,21320,21322,21324	Amethyst javelin	ammunition																		135
+21326,21332,21334,21336	Amethyst arrow	#4740
+21328	Amethyst fire arrow	#4740
+21330	Amethyst fire arrow (lit)	#4740
+21354	Hand fan	#4565
+21633	Ancient wyvern shield	shield		DRAGON_SLAYER_I			75		70					-10	-10	-10	-10	15	-2		2		72	80	75	-5	15
+21643	Granite boots	feet				50	50										-1	-3	3				15	16	17	8
+21646	Granite longsword	weapon			50	50								56	65	-2			62					3	2			5		sword
+21649	Merfolk trident	weapon												8	8	8			4				1	1				5	2	spear
+21733	Guardian boots	feet					75										-1	-3	3			2	32	32	32	24	-3
+21736	Granite gloves	hands				50	50							5	5	9	-1	-3	7				8	8	8	5	-3
+21739	Granite ring	ring				50	50																2	2	2	12	-2
+21742	Granite hammer	weapon			50	50										57	-1	-3	56									4		hammer
+21752,25193,26685	Granite ring (i)	ring				50	50																4	4	4	24	-4
+21760	Kharedst's memoirs	shield																				1
+21776,24232	Imbued saradomin max cape	cape			99	99	99	99	99	99	99	99						15			2		3	3	3		15
+21780,24233	Imbued zamorak max cape	#21776
+21784,24234	Imbued guthix max cape	#21776
+21791,24248,29617	Imbued saradomin cape	cape							75									15			2		3	3	3		15
+21793,24249,29615	Imbued guthix cape	#21791
+21795,24250,29613	Imbued zamorak cape	#21791
+21838	Shaman mask	head	f2p														-2	2					6	7	5	6	-1
+21892,22242	Dragon platebody	body					60										-15	-30					109	107	97	106	-6
+21895	Dragon kiteshield	shield					60										-3	-8					56	60	58	58	-1
+21898,24135	Assembler max cape	cape		DRAGON_SLAYER_II	99	99	99	99	99	99	99	99					8			2			1	1	1	2	8
+21902,28053	Dragon crossbow	weapon						64									94											6		crossbow	877,879,880,881,9139,9140,9141,9142,9143,9144,9145,9236,9237,9238,9239,9240,9241,9242,9243,9244,9245,9335,9336,9337,9338,9339,9340,9341,9342,11875,21316,21905,21932,21934,21936,21938,21940,21942,21944,21946,21948,21950,21955,21957,21959,21961,21963,21965,21967,21969,21971,21973
+21905,21924,21926,21928	Dragon bolts	ammunition						64												122
+21932	Opal dragon bolts (e)	#21905
+21934	Jade dragon bolts (e)	#21905
+21936	Pearl dragon bolts (e)	#21905
+21938	Topaz dragon bolts (e)	#21905
+21940	Sapphire dragon bolts (e)	#21905
+21942	Emerald dragon bolts (e)	#21905
+21944	Ruby dragon bolts (e)	#21905
+21946	Diamond dragon bolts (e)	#21905
+21948	Dragonstone dragon bolts (e)	#21905
+21950	Onyx dragon bolts (e)	#21905
+21955	Opal dragon bolts	#21905
+21957	Jade dragon bolts	#21905
+21959	Pearl dragon bolts	#21905
+21961	Topaz dragon bolts	#21905
+21963	Sapphire dragon bolts	#21905
+21965	Emerald dragon bolts	#21905
+21967	Ruby dragon bolts	#21905
+21969	Diamond dragon bolts	#21905
+21971	Dragonstone dragon bolts	#21905
+21973	Onyx dragon bolts	#21905
+22002	Dragonfire ward	shield		DRAGON_SLAYER_I			75	70						-10	-10	-10	15	-10	-2	8			25	30	28	68	28
+22109,24222	Ava's assembler	cape		DRAGON_SLAYER_II			35	70									8			2			1	1	1	2	8
+22111	Dragonbone necklace	neck								70				10	10	10	10	10	2			12	2	2	2	2	2
+22114	Mythical cape	cape														6			1			1	8	8	8	8	8
+22227	Bullet arrow	ammunition															46			125
+22228	Field arrow	#22227
+22229	Blunt arrow	#22227
+22230	Barbed arrow	#22227
+22244	Dragon kiteshield (g)	shield					60										-2	-8					56	60	58	58	-1
+22251	Oak shield	shield					10																5	6	4	5	1
+22254	Willow shield	shield					30																6	7	5	6	2
+22257	Maple shield	shield					40																7	8	6	7	2
+22260	Yew shield	shield					40																8	9	7	8	3
+22263	Magic shield	shield					40																10	13	9	9	3
+22266	Redwood shield	shield					40																12	15	11	10	4
+22269	Hard leather shield	shield					10	20						-15	-15	-11	2	-10					8	7	7	9	5
+22272	Snakeskin shield	shield					30	30						-15	-15	-11	3	-10					10	9	8	10	7
+22275	Green d'hide shield	shield					40	40						-15	-15	-11	4	-10					14	12	11	11	9
+22278	Blue d'hide shield	shield					40	50						-15	-15	-11	5	-10					16	14	12	12	12
+22281	Red d'hide shield	shield					40	60						-15	-15	-11	6	-10					18	16	14	13	13
+22284	Black d'hide shield	shield					40	70						-15	-15	-11	7	-10					21	18	16	14	15
+22288,33326	Trident of the seas (e)	#11905
+22292,33318	Trident of the swamp (e)	#12899
+22296	Staff of light	#11791
+22316	Prop sword	#4565
+22322,24186	Avernic defender	shield			70		70							30	29	28	-4	-5	8				30	29	28	-4	-5
+22323,25731	Sanguinesti staff	weapon							82								-4	25					2	3	1		15	4		powered
+22324,25734	Ghrazi rapier	weapon			80									100	55				93									4		dagger
+22325,25736,25739	Scythe of vitur	weapon			80	90								70	125	30		-6	75				-2	8	10			5	2	axe
+22326	Justiciar faceguard	head					75										-2	-6				2	60	63	59	67	-6
+22327	Justiciar chestguard	body					75										-20	-40				4	132	130	117	142	-16
+22328	Justiciar legguards	legs					75										-17	-31				4	95	92	93	102	-14
+22370,22368	Bryophyta's staff	weapon	f2p		30				30					10	-1	40		15	50				2	3	1		15	5		staff
+22398	Ivandis flail	weapon			40									24	38	62		8	42			5	4	4	2		8	5		staff
+22433	Emerald sickle (b)	weapon																	2			5		1	1	1	1	5		sword
+22435	Enchanted emerald sickle (b)	weapon																	3			5		1	1	1	1	5		sword
+22545	Viggora's chainmace	weapon			60									53	-2	67			66			2		1				4		mace
+22550	Craw's bow	weapon						60									75			60								4	2	bow
+22555	Thammaron's sceptre	weapon							60									15									20	4		powered
+22557	Amulet of avarice	#1704
+22684	Eek	#4565
+22719	Candy cane	#4565
+22731,22734,22737,22740,22743	Dragon hasta	weapon			60									55	55	55			60				-15	-15	-12	-15		4		spear
+22804,22806,22808,22810	Dragon knife	weapon						60									28			30								3		thrown
+22838	Fish sack	#3759
+22840	Golden tench	#2460
+22943	Rada's blessing 2	#20220
+22945	Rada's blessing 3	#20220
+22947	Rada's blessing 4	ammunition																				2
+22951	Boots of brimstone	feet					70	70	70			44		3			5	3					10	10	10	5	5
+22954	Devout boots	feet								60												5
+22975	Brimstone ring	ring												4	4	4	4	6	4				4	4	4	4	6
+22978	Dragon hunter lance	weapon			78									85	65	65			70									4		spear
+22981	Ferocious gloves	hands		DRAGON_SLAYER_II	80		80							16	16	16	-16	-16	14
+22986	Bonecrusher necklace	#22111
+23037	Boots of stone	feet										44											1	1	1
+23047	Mystic hat (dusk)	#4089
+23050	Mystic robe top (dusk)	#4091
+23053	Mystic robe bottom (dusk)	#4093
+23056	Mystic gloves (dusk)	#4095
+23059	Mystic boots (dusk)	#4097
+23091	Ornate gloves	#1059
+23093	Ornate boots	#1061
+23095	Ornate legs	legs	f2p														-7	-21					11	10	10	10	-4
+23097	Ornate top	#1101
+23099	Ornate cape	#1007
+23101	Ornate helm	head	f2p														-2	-6					6	7	5	6	-1
+23108	Birthday cake	#20836
+23188	Guthix d'hide shield	shield					40	70						-15	-15	-11	7	-10				1	21	18	16	14	15
+23191	Saradomin d'hide shield	#23188
+23194	Zamorak d'hide shield	#23188
+23197	Ancient d'hide shield	#23188
+23200	Armadyl d'hide shield	#23188
+23203	Bandos d'hide shield	#23188
+23206	Dual sai	weapon												11	8	-4		-4	14									5	2	dagger
+23242	3rd age plateskirt	#10346
+23246	Fremennik kilt	legs															-7	-21	1				11	10	10	10	-4
+23249	Rangers' tights	legs						40									15	-10
+23258	Gilded coif	head															4	-1					4	7	8	6	4
+23261	Gilded d'hide vambraces	hands	f2p					40									8	-10					3	2	4		2
+23264	Gilded d'hide body	body	f2p				40	40									15	-15					40	32	45	40	20
+23267	Gilded d'hide chaps	legs	f2p					40									8	-10					22	16	24	22	8
+23276	Gilded pickaxe	weapon	f2p											26	-2	24			29					1				5		pickaxe
+23279	Gilded axe	#1359
+23282	Gilded spade	#20836
+23336	3rd age druidic robe top	body								65												8
+23339	3rd age druidic robe bottoms	legs								65												6
+23342	3rd age druidic staff	weapon			65					65				7	-1	25		10	32			6	2	3	1		10	5		staff
+23345	3rd age druidic cloak	cape								65								1				3	3	3	3	3	3
+23351	Cape of skulls	#6568
+23357	Rain bow	weapon															8											4	2	bow	882,884,33553,33559
+23363	Staff of bob the cat	weapon												2	-1	10		10	7				2	3	1		10	5		staff
+23389	Spiked manacles	feet															-1	-3	4								-4
+23446	Giant easter egg	#20836
+23522	Mask of ranul	#740
+23528	Sarachnis cudgel	weapon			65									30		70			70									4		mace
+23673	Crystal axe	weapon			70									-2	38	32			42					1				5		axe
+23680	Crystal pickaxe	weapon			70									38	-2	32			42					1				5		pickaxe
+23762	Crystal harpoon	weapon			70									38	32				42					1				5		dagger
+23785	Ardougne knight helm	head															-3	-6					6	7	5	6	-1
+23787	Ardougne knight platebody	body															-15	-30					21	20	12	20	-6
+23789	Ardougne knight platelegs	legs															-11	-21					11	10	10	10	-4
+23861	Crystal sceptre	weapon												8	10	16			20									5		hammer
+23862	Crystal axe (gauntlet)	weapon												4	4	4			5									5		axe
+23863	Crystal pickaxe (gauntlet)	weapon												4	4	4			5									5		pickaxe
+23864	Crystal harpoon (gauntlet)	weapon												4	4	4			5									5		dagger
+23971,27705,27717,27729,27741,27753,27765,27777,33031	Crystal helm	head		SONG_OF_THE_ELVES			70										9	-10				2	12	8	14	18	10
+23975,27697,27709,27721,27733,27745,27757,27769,33023	Crystal body	body		SONG_OF_THE_ELVES			70										31	-18				3	46	38	48	68	44
+23979,27701,27713,27725,27737,27749,27761,27773,33027	Crystal legs	legs		SONG_OF_THE_ELVES			70										18	-12				2	26	21	30	38	34
+23983	Crystal bow	weapon		ROVING_ELVES				70									100			78								5	2	bow
+23987	Crystal halberd	weapon			70	35								85	110	5		-4	118				-1	4	5			7	2	halberd
+23991,24127	Crystal shield	shield					70										-10	-10					51	54	53	80
+23995	Blade of saeldor	weapon		SONG_OF_THE_ELVES	80									55	100				93									4		sword
+24034	Dragonstone full helm	#1163
+24037	Dragonstone platebody	#3481
+24040	Dragonstone platelegs	#1079
+24043	Dragonstone boots	#4131
+24046	Dragonstone gauntlets	hands					40							8	8	8	-3	-4	4				8	8	8	4	-4
+24144	Staff of balance	#11791
+24192,24194	Armadyl halo	#12637
+24195,24197	Bandos halo	#12637
+24198,24200	Seren halo	#12637
+24201,24203	Ancient halo	#12637
+24204,24206	Brassica halo	#12637
+24219	Swift blade	weapon	f2p																									3		dagger
+24266,24265	V's shield	shield					40					60											27	31	29	29	5
+24271	Neitiznot faceguard	head		THE_FREMENNIK_EXILES			70												6			3	36	34	38	34	3
+24288	Dagon'hai hat	head					40		70									5			1	2					5
+24291	Dagon'hai robe top	body					40		70									25			1	2					21
+24294	Dagon'hai robe bottom	legs					40		70									18			1	2					14
+24327	Skeleton lantern	#20836
+24417	Inquisitor's mace	weapon			80									52	-4	102			96			2						4		mace
+24419	Inquisitor's great helm	head				70	30									10	-5	-5	6			1	19	10	21	12
+24420	Inquisitor's hauberk	body				70	30									16	-10	-11	4			2	67	55	71	35
+24421	Inquisitor's plateskirt	legs				70	30									12	-5	-9	2			2	42	30	49	22
+24422	Nightmare staff	weapon							72		50							16			15						14	5		staff
+24423	Harmonised nightmare staff	weapon							82		50							16			15						14	5		staff
+24424,29609	Volatile nightmare staff	#24423
+24425	Eldritch nightmare staff	#24423
+24537	Carrot sword	#11707
+24539	'24-carat' sword	#4565
+24551,25870,25872,25874,25876,25878,25880,25882	Blade of saeldor (c)	#23995
+24693	Ruby sickle (b)	weapon																	4			5		1	1	1	1	5		sword
+24695	Enchanted ruby sickle (b)	weapon																	6			5		1	1	1	1	5		sword
+24697	Blisterwood sickle	weapon			50									30	38				32			5	1	2	2	2	2	5		sword
+24699	Blisterwood flail	weapon			50									30	44	68		8	46			5	4	4	2		8	5		staff
+24780	Amulet of blood fury	#6585
+24792	Severed leg	#2460
+24855	Mythical max cape	cape			99	99	99	99	99	99	99	99				6			1			1	8	8	8	8	8
+24880	Amy's saw	weapon												2	5	-2			5					2	1			5		sword
+25163	Decorative boots (red)	feet	f2p				5										-1	-3					5	6	7
+25165	Decorative full helm (red)	#1157
+25167	Decorative boots (white)	feet	f2p				20										-1	-3					8	9	10
+25169	Decorative full helm (white)	#1159
+25171,25173	Decorative boots (gold)	feet	f2p				30										-1	-3	1				10	11	12
+25174,25176	Decorative full helm (gold)	#1161
+25314	Giant boulder	#20836
+25344,25346	Soul cape	cape																				8
+25389	Swampbark body	body					50		50									15					38	44	48		21
+25392	Swampbark gauntlets	hands					50		50									3					4	3	5		4
+25395	Swampbark boots	feet					50		50									3					4	3	5		4
+25398	Swampbark helm	head					50		50									4					13	11	14		5
+25401	Swampbark legs	legs					50		50									10					20	22	24		15
+25404	Bloodbark body	body					60		60									21			1		53	39	64		24
+25407	Bloodbark gauntlets	hands					60		60									4					5	4	6		5
+25410	Bloodbark boots	feet					60		60									4					5	4	6		5
+25413	Bloodbark helm	head					60		60									5			1		16	14	17		6
+25416	Bloodbark legs	legs					60		60									16			1		33	31	38		17
+25434	Zealot's robe top	body																				7
+25436	Zealot's robe bottom	legs																				6
+25438	Zealot's helm	head																				1
+25440	Zealot's boots	feet																				1
+25500	Cursed banana	#20836
+25502	Banana cape	#3759
+25557	Dark flippers	#6666
+25574	Tome of water	#20714
+25585,25587	Fish sack barrel	#3759
+25604	Gregg's eastdoor	weapon	f2p											-100	-100	-50			-10									7	2	hammer
+25641,25643	Barronite mace	weapon	f2p		40									20	-2	40			40			2						4		hammer
+25818	Book of the dead	shield																6				3
+25849,25851,25855,25857	Amethyst dart	ammunition						50												28
+25865	Bow of faerdhinen	weapon		SONG_OF_THE_ELVES				80									128			106								5	2	bow
+25867,25884,25886,25888,25890,25892,25894,25896,33021	Bow of faerdhinen (c)	#25865
+25979	Keris partisan	weapon			65									58	-2	57		2	45			3						4		pickaxe
+25981	Keris partisan of breaching	weapon			80									58	-2	57		2	45			3						4		pickaxe
+25985	Elidinis' ward	shield					80		80	80								5			3	1	5	3	9	6
+26156	Group ironman helm	#1153
+26158,26160,26162,26164	Group ironman platebody	#1115
+26166	Group ironman platelegs	#1067
+26168	Group ironman bracers	hands	f2p																				1	1	1	1	1
+26170	Hardcore group ironman helm	#1153
+26172,26174,26176,26178	Hardcore group ironman platebody	#1115
+26180	Hardcore group ironman platelegs	#1067
+26182	Hardcore group ironman bracers	#26168
+26219,27246	Osmumten's fang	weapon			82									105	75				103									5		dagger
+26221	Ancient ceremonial top	body																				6
+26223	Ancient ceremonial legs	legs																				5
+26225	Ancient ceremonial mask	head																				2
+26227	Ancient ceremonial gloves	hands																				1
+26229	Ancient ceremonial boots	#25440
+26233	Ancient godsword	#11802
+26235	Zaryte vambraces	hands					45	80						-8	-8	-8	18			2		1	8	8	8	8	5
+26241	Virtus mask	head					75		78								-3	8			2	1	15	14	16		6
+26243	Virtus robe top	body					75		78								-11	35			2	2	47	36	56		31
+26245	Virtus robe bottom	legs					75		78								-9	26			2	1	31	28	34		22
+26260	Haunted wine bottle	#4565
+26374	Zaryte crossbow	weapon						80									110					1	14	14	12	16	15	6		crossbow	877,879,880,881,9139,9140,9141,9142,9143,9144,9145,9236,9237,9238,9239,9240,9241,9242,9243,9244,9245,9335,9336,9337,9338,9339,9340,9341,9342,11875,21316,21905,21932,21934,21936,21938,21940,21942,21944,21946,21948,21950,21955,21957,21959,21961,21963,21965,21967,21969,21971,21973
+26382,28254	Torva full helm	head					80										-5	-5	8			1	59	60	62	57	-2
+26384,28256	Torva platebody	body					80										-14	-18	6			1	117	111	117	142	-11
+26386,28258	Torva platelegs	legs					80										-11	-24	4			1	87	78	79	102	-9
+26948,26945,26950	Pharaoh's sceptre	weapon			30				30					7	-1	25		10	32				2	3	1		10	5		hammer
+27021	Colossal blade	weapon			60									-4	98	65		-4	100							-1		6	2	axe
+27042	Group ironman helm (unranked)	#1153
+27044	Group ironman platelegs (unranked)	#1067
+27046	Group ironman bracers (unranked)	#26168
+27048,27050,27052,27054	Group ironman platebody (unranked)	#1115
+27226	Masori mask	head					30	80									12	-1		2			3	4	3	4	6
+27229	Masori body	body					30	80									43	-4		4			37	35	38	33	25
+27232	Masori chaps	legs					30	80									27	-2		2			26	24	29	22	19
+27235	Masori mask (f)	head					80	80									12	-1		2		1	8	10	12	9	12
+27238	Masori body (f)	body					80	80									43	-4		4		1	59	52	64	60	74
+27241	Masori chaps (f)	legs					80	80									27	-2		2		1	35	30	39	37	46
+27251	Elidinis' ward (f)	shield					80		80	80								25			5	4	53	55	73	52	2
+27253	Elidinis' ward (or)	#27251
+27275	Tumeken's shadow	weapon							85									35				1					20	5	2	powered
+27287	Keris partisan of corruption	#25981
+27291	Keris partisan of the sun	#25981
+27363,27365	Masori assembler max cape	cape			99	99	99	99	99	99	99	99					8			2			1	1	1	2	8
+27374,27376	Masori assembler	cape					35	70									8			2			1	1	1	2	8
+27414	Giant stopwatch	#20164
+27418	Bronze speedrun trophy	#20164
+27420	Silver speedrun trophy	#20164
+27422	Gold speedrun trophy	weapon												-100	-100	-50			-10									5	2	hammer
+27424	Platinum speedrun trophy	#27422
+27550,27551	Ghommal's avernic defender 5	shield												30	29	28	-4	-5	8				30	29	28	-4	-5
+27552,27553	Ghommal's avernic defender 6	#27550
+27580	Festive nutcracker staff	#11707
+27586	Sweet nutcracker staff	#11707
+27610,27612	Venator bow	weapon						80									90			25								5	2	bow	882,884,886,888,890,892,4160,11212,21326,33553,33559,33565,33571,33577,33583,33589,33595,33601
+27624,27626	Ancient sceptre	weapon			50	60			70					20	-1	50		20	60		10	-1	2	3	1		15	4		staff
+27655	Webweaver bow	weapon						70									85			65								4	2	bow
+27660	Ursine chainmace	weapon			70									53	-2	71			74			2						4		mace
+27665	Accursed sceptre	weapon							70									22									20	4		powered
+27679	Accursed sceptre (a)	weapon							70									22									20	5		staff
+27690,29607	Voidwaker	weapon			75									70	80	-2		5	80					1			2	4		sword
+27783	Diamond speedrun trophy	#27422
+27788	Thammaron's sceptre (a)	weapon							60									15									20	5		staff
+27810	Dragon candle dagger	#4565
+27820	10th birthday balloons	#4565
+27871	Giant bronze dagger	weapon	f2p											4	2	-4		1	3								1	4	2	axe
+28128	Love crossbow	weapon	f2p											-100	-100	-50			-20									3	2	hammer
+28196	Bronze felling axe	weapon												-3	6	3			8					1				7	2	axe
+28199	Iron felling axe	weapon												-3	8	4			11					1				7	2	axe
+28202	Steel felling axe	weapon			5									-3	12	9			14					1				7	2	axe
+28205	Black felling axe	weapon			10									-2	10	8			12					1				7	2	axe
+28208	Mithril felling axe	weapon			20									-3	19	16			20					1				7	2	axe
+28211	Adamant felling axe	weapon			30									-3	27	24			30					1				7	2	axe
+28214	Rune felling axe	weapon			40									-3	41	38			46					1				7	2	axe
+28217	Dragon felling axe	weapon			60									-3	60	51			67					1				7	2	axe
+28220	Crystal felling axe	weapon			70									-3	60	51			67					1				7	2	axe
+28226	3rd age felling axe	weapon			65									-3	60	51			67					1				7	2	axe
+28260,28473	Blood ancient sceptre	weapon			50	60			75					20	-1	50		20	60		10	-1	2	3	1		15	4		staff
+28262,28474	Ice ancient sceptre	#28260
+28264,28475	Smoke ancient sceptre	#28260
+28266,28476	Shadow ancient sceptre	#28260
+28307	Ultor ring	ring																	12
+28310	Venator ring	ring															10			2
+28313	Magus ring	ring																15			2
+28316	Bellator ring	ring													20				6
+28327,28329	Ring of shadows	ring												4	4	4	4	5	2			2					5
+28338,33335	Soulreaper axe	weapon			80	80								28	134	66			125									5	2	axe
+28585	Warped sceptre	weapon							62									12					2	3	1		12	4		powered
+28630	Twitcher's gloves	#3799
+28672	Fancier boots	#9005
+28792	Bone mace	weapon			50									40	-2	60			55									4		mace
+28794	Bone shortbow	#861
+28796	Bone staff	weapon							50									14										4		powered
+28810	Zombie axe	weapon			65									-3	105	90			107				-1			-1		5		axe
+28837	Irit tar	#4803
+28869	Hunters' sunlight crossbow	weapon						66									79											4		crossbow	28872,28878
+28872	Sunlight antler bolts	ammunition						66												55
+28878	Moonlight antler bolts	ammunition						66												60
+28902,28906	Dizana's max cape	cape			99	99	99	99	99	99	99	99					18			3
+28922,28919	Tonalztics of ralos	weapon						75									115			55		2						7		thrown
+28933	Sunfire fanatic helm	head					40			60							-3	-6				6	30	32	27	30	-1
+28936	Sunfire fanatic cuirass	body					40			60							-15	-30				10	82	80	72	80	-6
+28939	Sunfire fanatic chausses	legs					40			60							-11	-4				8	51	49	47	49	-4
+28945	Echo boots	feet					75										-1	-3	3			4	32	32	32	24	-3
+28951,28947,28949,28953	Dizana's quiver	cape						75									18			3
+28955,28957	Blessed dizana's quiver	#28951
+28988	Blue moon spear	weapon			70				75					70	62	62		30	71		5		2	3	1		15	5	2	battlestaff
+28991	Atlatl dart	ammunition
+28997	Dual macuahuitl	weapon			70	75								115	-4	121		-4	81									4	2	mace
+29000	Eclipse atlatl	weapon			50	50		75									87		40									4	2	bow	28991
+29004,29031	Eclipse moon chestplate	body					50	75									31	-15	3				15	18	57	32	55
+29007,29033	Eclipse moon tassets	legs					50	75									17	-15	1				9	13	37	17	31
+29010,29035	Eclipse moon helm	head					50	75									8	-6	3				2	3	14	4	10
+29013,29037	Blue moon chestplate	body					50		75									30	2		1				51		28
+29016,29039	Blue moon tassets	legs					50		75									22	1		1				23		32
+29019,29041	Blue moon helm	head					50		75									6	3		1				10		6
+29022,29043	Blood moon chestplate	body				75	50										-10	-15	4				60	80	80	79	40
+29025,29045	Blood moon tassets	legs				75	50										-7	-21	2				30	50	49	46	32
+29028,29047	Blood moon helm	head				75	50										-2	-6	4				20	31	34	29	7
+29084	Sulphur blades	weapon			55									11	72				64									4	2	sword
+29280	Mixed hide top	body					50	60						4	-2	-3	27	-15	2				33	39	43	32	30
+29283	Mixed hide legs	legs						60						3	-1	-2	14	-10					20	23	22	20	16
+29286	Mixed hide boots	feet					50	60									5	-10	2				4	5	6	3	3
+29289	Mixed hide cape	cape					50	60									5	-15	1				2	2	2	1	5
+29305	Hunter's spear	weapon				30		55									73		48			1						6		thrown
+29560	Elite black full helm	head					40										-3	-6				4	13	14	11	13	-1
+29562	Elite black platebody	body					40										-15	-30				8	46	44	38	44	-6
+29564	Elite black platelegs	legs					40										-11	-21				6	24	22	20	22	-4
+29566	Dark squall hood	#740
+29568	Dark squall robe top	body																4									4
+29570	Dark squall robe bottom	legs																3									3
+29577	Burning claws	weapon			60									43	54				32				3	6	1			4	2	sword
+29589	Emberlight	weapon			77									63	70				13					3	2		5	4		sword
+29591	Scorching bow	weapon						77									124			40								5	2	bow	882,884,886,888,890,892,4160,11212,21326,33553,33559,33565,33571,33577,33583,33589,33595,33601
+29594	Purging staff	weapon			50				77					10	-5	83		37	62		10		1	1			25	5		staff
+29796	Noxious halberd	weapon			80									80	132				142									5	2	halberd
+29801	Amulet of rancour	neck									90			25	25	25	-8	-6	12			2
+29804	Amulet of rancour (s)	neck												25	25	25	-8	-6	12			2
+29806	Aranea boots	feet															6	5	4			1
+29889	Glacial temotli	weapon			55									11		72			64			2						4	2	hammer
+29892	Pendant of ates (inert)	#13392
+29893	Pendant of ates	neck																				2					3
+30064	Tome of earth	#20714
+30070	Dragon hunter wand	weapon							65									16			10						16	4		staff
+30073	Hueycoatl hide coif	head					40	70									7	-1				2	4	7	10	8	5
+30076	Hueycoatl hide body	body					40	70									30	-15				3	55	47	60	55	56
+30079	Hueycoatl hide chaps	legs						70									17	-10				2	31	25	33	31	30
+30082	Hueycoatl hide vambraces	#10368
+30111	Helmet of the moon	head																3				3	6	7	5	6	3
+30321	Zombie helmet	head				50	50									8	-2	-4	2				30	32	38	30
+30634	Twinflame staff	weapon							60					7	-1	28		12	22				2	3	1		12	6		staff
+30694	Castle wars arrow	#4803
+30696	Castle wars bolts	#21905
+30750,30777	Oathplate helm	head					78								10		-7	-2	6				50	72	45	50
+30753,30779	Oathplate chest	body					78								16		-18	-16	4				105	128	100	112	-5
+30756,30781	Oathplate legs	legs					78								12		-14	-12	2				75	100	73	81	-3
+30759	Soulflame horn	weapon							80					2		21			23		1			7	3		11	5		mace
+30891	Keris partisan of amascut (outside toa)	#25981
+30895	Steel ring	ring																					24	24	24
+30955	Arkan blade	weapon			60									55	70				64			1						4		sword
+30957	Earthbound tecpatl	weapon			55									72	11				64			2						4	2	dagger
+31049	Redwood hiking staff	weapon												-4	-4	10												5		hammer
+31081	Antler guard	shield								50				15	15	15	9	9	5	2		5	-15	-15	-15	-15	-15
+31088	Avernic treads	feet				80	80	80	80					5	5	5	15	11	4	2	1		21	25	25	10	10
+31091	Avernic treads (pr)	feet				80	80	80	80					5	5	5	15	11	6	2	1		21	25	25	10	10
+31092	Avernic treads (pe)	feet				80	80	80	80					5	5	5	15	11	4	3	1		21	25	25	10	10
+31093	Avernic treads (et)	feet				80	80	80	80					5	5	5	15	11	4	2	2		21	25	25	10	10
+31094	Avernic treads (pr)(pe)	feet				80	80	80	80					5	5	5	15	11	6	3	1		21	25	25	10	10
+31095	Avernic treads (pr)(et)	feet				80	80	80	80					5	5	5	15	11	6	2	2		21	25	25	10	10
+31096	Avernic treads (pe)(et)	feet				80	80	80	80					5	5	5	15	11	4	3	2		21	25	25	10	10
+31097	Avernic treads (max)	feet				80	80	80	80					5	5	5	15	11	6	3	2		21	25	25	10	10
+31106	Confliction gauntlets	hands									90						-4	20			7	2	15	18	7	5	5
+31113,31115	Eye of ayak	weapon							83									30				2	1	5	5		10	3		powered
+31248	Belle's folly	weapon			65									100	78	-3			102				20	15	-9			5		dagger
+31288	Sailing cape	#6568
+31290	Sailing cape(t)	#9766
+31398	Tortugan shield	cape																					8	8	6	8
+31575	Camphor blowpipe	weapon						45									12			2								3	2	thrown	806,807,808,809,3093
+31579	Ironwood blowpipe	weapon						55									16			4								3	2	thrown	806,807,808,809,810,3093
+31583	Rosewood blowpipe	weapon						65									22			6								3	2	thrown	806,807,808,809,810,811,3093
+32879	Aquanite hopper	shield						60						-5	-5	-3	12	-13		1
+33002	Holy moleys	#12598
+33101	Mooleta	shield	f2p											5	7	7	-1	-1	1				4	8	8	-1	-2
+33151,33153,33155,33157,33159,33161,33163	Archibald	#20836
+33553	Seeking bronze arrow	ammunition															20			7
+33559	Seeking iron arrow	ammunition															20			10
+33565	Seeking steel arrow	ammunition															20			16
+33571	Seeking mithril arrow	ammunition															20			22
+33577	Seeking adamant arrow	ammunition															20			31
+33583	Seeking rune arrow	ammunition															20			49
+33589	Seeking amethyst arrow	ammunition															20			55
+33595	Seeking dragon arrow	ammunition															20			60
+33601	Seeking broad arrows	ammunition						50									20			28
+33631	Crimson kisten	weapon			60	85										80			56									4	2	mace
+33639	Necklace of rupture	neck									90						20			8		3
+33709	Diamond sickle (b)	weapon																	8			5		1	1	1	1	5		sword
+33711	Enchanted diamond sickle (b)	weapon																	12			5		1	1	1	1	5		sword
+33713	Blisterwood sickle (e)	weapon												44	56				56			5	1	2	2	2	2	5		sword
+33716	Blisterwood stake	weapon						50									16			14								3		thrown
+33718	Hallowed flail	weapon			50									32	68			10	46			6		2			10	4		flail
+33722	Sunspear	weapon			50									100	21	60			70			7		42	28			5	2	spear
+33790	Spine	weapon						50									16			26								3		thrown
+33800	Silvthrill ballista	weapon															125			15								6	2	crossbow	33801
+33801	Silvthrill javelin	#830
+34027	Hallowfell	weapon			75										117	25			110			4						6	2	axe
+34063	Vampyre snelm	#3327
+34401	Necklace of fangs	neck															12			1
+34407	Amulet of air	neck							59									10
+34413	Amulet of water	#34407
+34419	Amulet of earth	#34407
+34425	Amulet of fire	#34407
+34428	Elemental amulet	#34407
+34625	Imbued ancient max cape	#21776
+34633,34607,34637	Imbued ancient cape	#21791
+34681	Ascension crossbows	weapon						80									34	3					-7	-5			10	3	2	crossbow	34684,34690,34696,34702,34708
+34684	Ascension bolts	ammunition						80												53
+34690	Diamond ascension bolts	ammunition						80												58
+34696	Diamond ascension bolts (e)	#34690
+34702	Onyx ascension bolts	#34690
+34708	Onyx ascension bolts (e)	#34690
+34715,34717	Obligator	weapon			85									22	-8	120			40			3		16		8	3	5	2	hammer
+34719	Rondache	shield					80										-8	-5	8				35	41	38	55	-6

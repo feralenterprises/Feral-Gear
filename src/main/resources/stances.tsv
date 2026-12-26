@@ -1,0 +1,19 @@
+Pattern	Attack modes in order
+sword	slash-accurate,slash-aggressive,stab-controlled
+dagger	stab-accurate,stab-aggressive,slash-aggressive
+thrown	light-rapid
+crossbow	heavy-rapid
+hammer	crush-accurate,crush-aggressive
+bow	ranged-rapid
+spear	stab-controlled,slash-controlled,crush-controlled
+pickaxe	stab-accurate,stab-aggressive,crush-aggressive
+axe	slash-accurate,slash-aggressive,crush-aggressive
+staff	crush-accurate,crush-aggressive,magic-cast
+mace	crush-accurate,crush-aggressive,stab-controlled
+halberd	stab-controlled,slash-aggressive
+whip	slash-accurate,slash-controlled
+battlestaff	stab-accurate,slash-aggressive,magic-cast
+powered	magic-accurate
+bludgeon	crush-aggressive
+bulwark	crush-accurate
+flail	slash-accurate,slash-aggressive
