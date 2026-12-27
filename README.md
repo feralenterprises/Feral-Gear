@@ -1,8 +1,8 @@
-# Feral Gear 0.10.0 | Windows playtest
+# Feral Gear 0.10.0
 
 Plan gear, switches and supplies from your OSRS bank. You withdraw and equip everything yourself. Feral Gear runs independently of Trash Panda Tracker and makes no runtime network requests.
 
-To play independently, extract this folder and double-click **PLAY-FERAL-GEAR.cmd**. **BUILD-FERAL-GEAR.cmd** runs tests and checks registration without starting the game. The first run downloads Java 11, Gradle 8.10 and RuneLite 1.13.10. Close other clients first. You can also run both plugins in one client from the Duo package.
+Once approved and available, install Feral Gear through RuneLite’s Plugin Hub. Feral Gear is a standalone plugin; Feral Activity is not required.
 
 ## Changes in 0.10.0
 
@@ -190,7 +190,7 @@ Always verify with [Items Kept on Death](https://oldschool.runescape.wiki/w/Item
 
 The plugin reads the bank on game ticks while the full bank is visible and the PIN keypad is closed. Fillers, placeholders and zero quantities do not count. Visible tab totals guard against incomplete reads. An empty bank needs two consecutive valid samples. Changed snapshots, encounter selection, saved kits and swap lists use one versioned file per hashed account ID. Files stay inside the RuneLite plugin directory. The plugin writes a temporary file and requests an atomic replacement. An unreadable record is preserved and the panel shows a memory-only warning.
 
-Event handlers read client state and forward snapshots to a serial queue. Session, Planner, Combat and Supplies hold the planning logic. GearPanel and its parts render on Swing's event thread with plain Java 2D. One timer drives all movement and stops when nothing moves. Lair pictures are prepared ahead on a Swing worker. Art asks the running client for its interface sprites and Sculptor for a boss's model, both a little at a time on the client thread and in memory only. Figure draws the model in software, the way the client's own renderer orders faces. Item sprites and widget changes also use the client thread. This private build uses PluginDependency, BankTagsService and TagManager plus the concrete BankTagsPlugin.openTag overload for in-memory layouts. The overload is outside the service contract. Public submission is on hold pending maintainer guidance. Both in-bank controls open temporary native layouts. Pre-Pot headings are rendered only over its own active bank view. Feral Gear does not write player tags or saved layouts.
+Event handlers read client state and forward snapshots to a serial queue. Session, Planner, Combat and Supplies hold the planning logic. GearPanel and its parts render on Swing's event thread with plain Java 2D. One timer drives all movement and stops when nothing moves. Lair pictures are prepared ahead on a Swing worker. Art asks the running client for its interface sprites and Sculptor for a boss's model, both a little at a time on the client thread and in memory only. Figure draws the model in software, the way the client's own renderer orders faces. Item sprites and widget changes also use the client thread. The Bank Tags integration uses PluginDependency, BankTagsService and TagManager plus the concrete BankTagsPlugin.openTag overload for in-memory layouts. This overload is outside the service contract and is subject to maintainer review. Both in-bank controls open temporary native layouts. Pre-Pot headings are rendered only over its own active bank view. Feral Gear does not write player tags or saved layouts.
 
 ## Build modes
 
